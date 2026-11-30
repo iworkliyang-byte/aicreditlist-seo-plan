@@ -1,0 +1,32 @@
+哥飞好，v8 已按您对 v7 的复核改完（站长已确认），麻烦再看一下：
+https://github.com/iworkliyang-byte/aicreditlist-seo-plan/tree/main/v8-2026-11-30
+（先看 channel-split-v8-report-2026-11-30-PST.md，明细在 csv 和 xlsx。仓库文件夹待上传。）
+
+按您意见改的：
+1. canva login 已改为您实测的 62.9（品牌）/ 91.8（常规），标为不达标；登录簇全部取消专页，只做产品页 H2 + 官方入口模块。下载/安装专页保留，claude code install 按您确认的 27,100 / 45.6 列入。取消/退款门槛改为 KD≤55；how to cancel chatgpt subscription 22,200 / 64.1 仍做段落。
+2. 第 1 批撤 Canva、补 Grok（grok price 5,400 / KD 0），仍是 7 页。Canva 钉在第 2 批，主打词一周后复核（最新一月 1,600，趋势 −52%）；canva pro subscription 不再作过渡主词。ChatGPT 从第 6 批改到第 3 批。github copilot price 留在第 1 批，已标注一周后复核（趋势 −48%，最新一月 5,400）。
+3. 三层索引已写成脚本断言：打词页核验通过后索引并进 sitemap；已核验信息页同样；待核验页 noindex / 不上线，不进 sitemap。信息完整页现为 47 个（原 51 减去 4 个不收产品），起步全部 noindex。新用户页计划与当前都不进 sitemap。当前进 sitemap 的页数是 0（六字段尚未核验）。产品记录仍保留，未核验的不发布。
+4. PolyBuzz、Chai、Talkie、Replika 已不收，移出产品地图。
+5. Gemini 家族：保留订阅页（google ai pricing 1,000 / 33.9）和 P-Gemini API / AI Studio（v7 已合并为 1 页，google ai studio free tier 5,400 / 39.1）。其余 9 个降为频道内段落（含 veo price 720 / KD 0、google antigravity pricing 1,300 / 35.9、google flow free 5,400 待补KD）。您原话是「保留 3 页」，但 API 与 AI Studio 在 v7 已是同一页，所以现在独立 URL 是 2 页。是否需要再留第 3 页，请您定。
+6. 原 163 页已按主打词月均分流：114 页月均 <200，不查 KD；45 页 ≥200，加上 9 个下载/取消专页候选，共 54 个词列为一次批量预筛名单。本次没有跑付费查询。预筛积分是根据本机其他项目里 bulk_keyword_difficulty 的回执推算的：单次一律 5 积分（观测 7–56 词/次），您说过一次可筛 200 词，54 个词一次能跑完，故估计 5 积分；这不是官方定价。48 个已批准的精评词仍待今晚重置后重跑（每词上限 2 积分，上限 96）。
+
+请您再看：以上是否妥当；Gemini 要不要补第 3 个独立 URL；预筛名单和积分估计是否可用。
+
+另外想请教建站方案。2026-11-10 曾经倾向托管 WordPress，主要是因为站长非技术出身，需要能在后台改优惠信息和核验日期。但站长记得您当时说用另外的方案；您的教程里也一贯推荐 GitHub + Vercel + Cloudflare 做静态站。
+
+您在短剧导航站给过明确选型（对话「第 11 轮」正式回复，原文已核对），大意是：
+- 框架：Next.js App Router + 静态生成（备选 Astro）。几百上千页是同一模板 × 不同数据，静态生成最省；框架本身不是 SEO 变量，输出完整 HTML 才是。
+- 内容：仓库内结构化 JSON/MDX，一实体一文件（备选再上 Supabase）。字段固定、AI 可批量写、Git 可回滚；数据模型选错才会全部重做。
+- 部署：GitHub + Vercel 自动部署；域名 DNS 放 Cloudflare，和部署解耦。
+- 评论以后再加：先 Cusdis，再视需求上 Supabase；不要用 Giscus。社区如要做，必须独立子域（如 Discourse），主站不索引这些 UGC 页。
+- 您原话：「WordPress 唯一真实的优势是自带评论和可视化编辑；恰好这两条对你都不重要。」「别为了『以后加评论』选 WordPress——这是代价最高的一个理由。」
+
+本站和短剧导航有相似处，也有不同处，想请您判断同一套是否适用：
+- 相似：一批模板页 × 多条产品数据（约 279 条产品记录，六字段；另有三层索引、第 1 批先上 7 页）；优惠要经常改，还要记下核验日期和官方出处；未核验的不能进 sitemap。
+- 不同：站长本人非技术，最关心的是「以后自己能改优惠和核验日期」，不一定能直接改仓库里的 JSON。这也是当初考虑 WordPress 的唯一原因。
+
+我们还有一个现成的「哥飞建站引擎」（后台在 https://gefeisites.iworkliyang.workers.dev，Cloudflare Workers）。
+
+请您建议：aicreditlist 是否仍应按短剧导航那套（Next.js 静态生成 + 仓库内结构化数据 + GitHub + Vercel + Cloudflare DNS）来做？如果站长需要轻量的可视化编辑，您更建议哪一种路径——Git 系 CMS、Supabase 后台，还是用现成的哥飞建站引擎？有没有应该明确不要用 WordPress 的理由，或相反、在这种「非技术站长要经常改价格」的场景下 WordPress 仍可接受的条件？
+
+谢谢！

@@ -1,0 +1,286 @@
+﻿页面ID,层级,产品实体,产品家族,独立URL,承载页,第一层通过,候选批次,主打词,主打词月均,主打词KD,六字段核验,核验日期,官方出处,索引层,计划索引策略,计划进sitemap,当前索引策略,当前进sitemap
+HOME,首页,—,HOME,True,HOME,True,第1批,ai free trial,880.0,15.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+HUB-免费额度,类型频道,—,HUB-免费额度,True,HUB-免费额度,True,第1批,free ai credits,110.0,24.8,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+HUB-学生,类型频道,—,HUB-学生,True,HUB-学生,True,第2批,ai student discounts,320.0,32.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+HUB-API平台,类型频道,—,HUB-API平台,True,HUB-API平台,True,第2批,cheapest llm api,260.0,35.8,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+HUB-新用户,类型频道（noindex）,—,HUB-新用户,True,HUB-新用户,True,导航（noindex，不进 sitemap）,,,,不适用（导航 noindex 页）,,,导航 noindex,noindex / 不上线,否,noindex / 不上线,否
+HUB-产品地图,产品地图（导航）,—,HUB-产品地图,True,HUB-产品地图,True,第2批,,,,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+CH-Canva,频道（= 核心产品主页）,Canva,Canva,True,CH-Canva,True,第2批,canva pro free trial,18100.0,31.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+CH-ChatGPT,频道（= 核心产品主页）,ChatGPT,ChatGPT,True,CH-ChatGPT,True,第3批,chatgpt plans,18100.0,47.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+CH-Claude,频道（= 核心产品主页）,Claude 订阅,Claude,True,CH-Claude,True,第1批,claude price,49500.0,0.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+CH-Google Gemini,频道（= 核心产品主页）,Gemini / Google AI 订阅,Google Gemini,True,CH-Google Gemini,True,第7批,google ai pricing,1000.0,33.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+CH-Microsoft Copilot,频道（= 核心产品主页）,Microsoft 365 Copilot,Microsoft Copilot,True,CH-Microsoft Copilot,True,第2批,microsoft 365 copilot price,6600.0,11.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+CH-OpenAI API,频道（= 核心产品主页）,OpenAI API,OpenAI API,True,CH-OpenAI API,True,第1批,openai api price,12100.0,0.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-10Web,产品主页,10Web,10Web,True,P-10Web,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,10web coupon,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-AI21,产品主页,AI21,AI API 平台（合规聚合/云推理）,True,P-AI21,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,ai21 pricing,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-AIML API,产品主页,AIML API,AI API 平台（合规聚合/云推理）,True,P-AIML API,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,aiml api pricing,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-AIVA,产品主页,AIVA,AIVA,True,P-AIVA,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,aiva ai free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-AWS Bedrock,产品主页,AWS Bedrock,AI API 平台（合规聚合/云推理）,True,P-AWS Bedrock,True,第2批,aws bedrock price,2400.0,26.1,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Abacus ChatLLM,产品主页,Abacus ChatLLM,Abacus ChatLLM,True,P-Abacus ChatLLM,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,chatllm abacus ai free,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Adobe Firefly,产品主页,Adobe Firefly,Adobe Firefly,True,P-Adobe Firefly,True,待批量预筛后定批次（主打词月均≥200，KD未查）,adobe firefly free tier,3600.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Aider,产品主页,Aider,Aider,True,P-Aider,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is aider free,40.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Amazon Q Developer,产品主页,Amazon Q Developer,Amazon Q Developer,True,P-Amazon Q Developer,True,第7批,amazon q developer pricing,170.0,35.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Amp,产品主页,Amp,Amp,True,P-Amp,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,amp code pricing,40.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Anyscale,产品主页,Anyscale,AI API 平台（合规聚合/云推理）,True,P-Anyscale,True,第10批,anyscale pricing,50.0,37.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Anything (Create),产品主页,Anything (Create),Anything (Create),True,P-Anything (Create),True,低量分流（主打词月均<200，不查KD；作段落或信息层）,create anything ai free,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Augment Code,产品主页,Augment Code,Augment Code,True,P-Augment Code,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,augment code free trial,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Azure AI Foundry,产品主页,Azure AI Foundry,AI API 平台（合规聚合/云推理）,True,P-Azure AI Foundry,True,待批量预筛后定批次（主打词月均≥200，KD未查）,azure ai foundry price,720.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Azure OpenAI,产品主页,Azure OpenAI,AI API 平台（合规聚合/云推理）,True,P-Azure OpenAI,True,第3批,azure openai service pricing,590.0,18.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Base44,产品主页,Base44,Base44,True,P-Base44,True,待批量预筛后定批次（主打词月均≥200，KD未查）,base44 pricing,2900.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Baseten,产品主页,Baseten,AI API 平台（合规聚合/云推理）,True,P-Baseten,True,待批量预筛后定批次（主打词月均≥200，KD未查）,baseten pricing,210.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Beacons,产品主页,Beacons,Beacons,True,P-Beacons,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Beautiful.ai,产品主页,Beautiful.ai,Beautiful.ai,True,P-Beautiful.ai,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,beautiful.ai promo code,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Blackbox AI,产品主页,Blackbox AI,Blackbox AI,True,P-Blackbox AI,True,待批量预筛后定批次（主打词月均≥200，KD未查）,blackbox ai free,390.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Bolt.new,产品主页,Bolt.new,Bolt.new,True,P-Bolt.new,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-BytePlus ModelArk,产品主页,BytePlus ModelArk,AI API 平台（合规聚合/云推理）,True,P-BytePlus ModelArk,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,byteplus modelark coding plan,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-CapCut,产品主页,CapCut,CapCut,True,P-CapCut,True,第2批,is capcut free,14800.0,29.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Captions,产品主页,Captions,Captions,True,P-Captions,True,待批量预筛后定批次（主打词月均≥200，KD未查）,captions free,390.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Cartesia,产品主页,Cartesia,Cartesia,True,P-Cartesia,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,cartesia pricing,140.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Cerebras,产品主页,Cerebras,AI API 平台（合规聚合/云推理）,True,P-Cerebras,True,第6批,cerebras coding plan,50.0,14.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Character.AI,产品主页,Character.AI,Character.AI,True,P-Character.AI,True,待批量预筛后定批次（主打词月均≥200，KD未查）,character.ai free,12100.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-ChatPDF,产品主页,ChatPDF,ChatPDF,True,P-ChatPDF,True,待批量预筛后定批次（主打词月均≥200，KD未查）,chatpdf free,210.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Chutes,产品主页,Chutes,AI API 平台（合规聚合/云推理）,True,P-Chutes,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is chutes ai free,30.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Cici AI,产品主页,Cici AI,Cici AI,True,P-Cici AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,cici ai image free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Civitai,产品主页,Civitai,Civitai,True,P-Civitai,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is civitai free,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Claude API,产品主页,Claude API,Claude,True,P-Claude API,True,第3批,claude api price,8100.0,26.2,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Claude Code,产品主页,Claude Code,Claude,True,P-Claude Code,True,第2批,claude coding pricing,33100.0,5.1,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-ClickUp Brain,产品主页,ClickUp Brain,ClickUp Brain,True,P-ClickUp Brain,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,clickup brain pricing,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Cline,产品主页,Cline,Cline,True,P-Cline,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,cline free models,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Clipdrop,产品主页,Clipdrop,Clipdrop,True,P-Clipdrop,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,clipdrop price,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Cloudflare Workers AI,产品主页,Cloudflare Workers AI,AI API 平台（合规聚合/云推理）,True,P-Cloudflare Workers AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,cloudflare workers ai pricing,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-CodeBuddy,产品主页,CodeBuddy,CodeBuddy,True,P-CodeBuddy,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,codebuddy code plan,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-CodeRabbit,产品主页,CodeRabbit,CodeRabbit,True,P-CodeRabbit,True,待批量预筛后定批次（主打词月均≥200，KD未查）,coderabbit price,590.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Codeium,产品主页,Codeium,Codeium,True,P-Codeium,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,is codeium free,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Codex,产品主页,Codex,ChatGPT,True,P-Codex,True,第4批,codex price,8100.0,9.2,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Cody,产品主页,Cody,Cody,True,P-Cody,True,第5批,cody sourcegraph pricing,10.0,16.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Cohere,产品主页,Cohere,AI API 平台（合规聚合/云推理）,True,P-Cohere,True,第9批,cohere pricing,90.0,43.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Colossyan,产品主页,Colossyan,Colossyan,True,P-Colossyan,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,colossyan pricing,30.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Consensus,产品主页,Consensus,Consensus,True,P-Consensus,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is consensus ai free,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Continue,产品主页,Continue,Continue,True,P-Continue,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Copilot Studio,产品主页,Copilot Studio,Microsoft Copilot,True,P-Copilot Studio,True,第3批,microsoft copilot studio price,1000.0,0.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Copy.ai,产品主页,Copy.ai,Copy.ai,True,P-Copy.ai,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,copy.ai free,170.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Coze,产品主页,Coze,Coze,True,P-Coze,True,第6批,coze pricing,10.0,24.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Creatify,产品主页,Creatify,Creatify,True,P-Creatify,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,creatify pricing,140.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Cursor,产品主页,Cursor,Cursor,True,P-Cursor,True,第2批,cursor price,9900.0,29.7,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-D-ID,产品主页,D-ID,D-ID,True,P-D-ID,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,studio d-id free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-DeepInfra,产品主页,DeepInfra,AI API 平台（合规聚合/云推理）,True,P-DeepInfra,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,deepinfra pricing,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-DeepSeek,产品主页,DeepSeek,DeepSeek,True,P-DeepSeek,True,第6批,deepseek api price,3600.0,31.5,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Descript,产品主页,Descript,Descript,True,P-Descript,True,待批量预筛后定批次（主打词月均≥200，KD未查）,descript price,1000.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Devin,产品主页,Devin,Devin,True,P-Devin,True,第5批,devin ai cost,50.0,28.6,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Dia Browser,产品主页,Dia Browser,Dia Browser,True,P-Dia Browser,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,dia browser pricing,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Dify,产品主页,Dify,Dify,True,P-Dify,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,dify pricing,30.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Dreamina,产品主页,Dreamina,Dreamina,True,P-Dreamina,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is dreamina ai free,170.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Durable,产品主页,Durable,Durable,True,P-Durable,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-EaseMate,产品主页,EaseMate,EaseMate,True,P-EaseMate,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Eden AI,产品主页,Eden AI,AI API 平台（合规聚合/云推理）,True,P-Eden AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,eden ai free neurons,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Elementor AI,产品主页,Elementor AI,Elementor AI,True,P-Elementor AI,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,elementor ai free trial,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-ElevenLabs,产品主页,ElevenLabs,ElevenLabs,True,P-ElevenLabs,True,第6批,elevenlabs price,1900.0,36.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Elicit,产品主页,Elicit,Elicit,True,P-Elicit,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,elicit ai free,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Emergent,产品主页,Emergent,Emergent,True,P-Emergent,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,emergent ai free credits,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Evoto,产品主页,Evoto,Evoto,True,P-Evoto,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,evoto ai price,590.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-FLUX,产品主页,FLUX,FLUX,True,P-FLUX,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,black forest labs flux 1 schnell free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Factory Droid,产品主页,Factory Droid,Factory Droid,True,P-Factory Droid,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,factory droid free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Fathom,产品主页,Fathom,Fathom,True,P-Fathom,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Featherless,产品主页,Featherless,AI API 平台（合规聚合/云推理）,True,P-Featherless,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is featherless ai free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Fellou,产品主页,Fellou,Fellou,True,P-Fellou,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is fellou ai free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Felo,产品主页,Felo,Felo,True,P-Felo,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is felo ai free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Figma AI,产品主页,Figma AI,Figma AI,True,P-Figma AI,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Firebase Studio,产品主页,Firebase Studio,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,firebase studio pricing,70.0,,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Fireflies,产品主页,Fireflies,Fireflies,True,P-Fireflies,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,fireflies ai free,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Fireworks AI,产品主页,Fireworks AI,AI API 平台（合规聚合/云推理）,True,P-Fireworks AI,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Fish Audio,产品主页,Fish Audio,Fish Audio,True,P-Fish Audio,True,待批量预筛后定批次（主打词月均≥200，KD未查）,fish audio free,480.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Flair AI,产品主页,Flair AI,Flair AI,True,P-Flair AI,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,flair ai free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Fliki,产品主页,Fliki,Fliki,True,P-Fliki,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,fliki ai free,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Flowith,产品主页,Flowith,Flowith,True,P-Flowith,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,flowith ai pricing,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Fotor,产品主页,Fotor,Fotor,True,P-Fotor,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is fotor free,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Freepik,产品主页,Freepik,Freepik,True,P-Freepik,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,freepik ai free,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Fyxer,产品主页,Fyxer,Fyxer,True,P-Fyxer,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,fyxer ai plans,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-GLM / Z.ai,产品主页,GLM / Z.ai,GLM / Z.ai,True,P-GLM / Z.ai,True,第6批,z.ai coding plan,1300.0,37.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Gamma,产品主页,Gamma,Gamma,True,P-Gamma,True,待批量预筛后定批次（主打词月均≥200，KD未查）,gamma ai free,210.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Gauth,产品主页,Gauth,Gauth,True,P-Gauth,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Gemini API / AI Studio,产品主页,Gemini API / AI Studio,Google Gemini,True,P-Gemini API / AI Studio,True,第8批,google ai studio free tier,5400.0,39.1,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Gemini CLI,产品主页,Gemini CLI,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,gemini cli free tier,140.0,34.7,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Gemini Code Assist,产品主页,Gemini Code Assist,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,gemini code assist standard pricing,50.0,48.3,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Genmo,产品主页,Genmo,Genmo,True,P-Genmo,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,genmo ai free,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Genspark,产品主页,Genspark,Genspark,True,P-Genspark,True,待批量预筛后定批次（主打词月均≥200，KD未查）,genspark ai pricing,880.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-GitHub Copilot,产品主页,GitHub Copilot,GitHub Copilot,True,P-GitHub Copilot,True,第1批,github copilot price,8100.0,24.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-GitLab Duo,产品主页,GitLab Duo,GitLab Duo,True,P-GitLab Duo,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,gitlab duo pricing,140.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Glean,产品主页,Glean,Glean,True,P-Glean,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Google Antigravity,产品主页,Google Antigravity,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,google antigravity pricing,1300.0,35.9,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Google Flow,产品主页,Google Flow,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,google flow free,5400.0,,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Google Jules,产品主页,Google Jules,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,google jules pricing,20.0,,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Google Whisk,产品主页,Google Whisk,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,whisk google ai free,90.0,,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Grammarly,产品主页,Grammarly,Grammarly,True,P-Grammarly,True,待批量预筛后定批次（主打词月均≥200，KD未查）,grammarly free test,9900.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Granola,产品主页,Granola,Granola,True,P-Granola,True,待批量预筛后定批次（主打词月均≥200，KD未查）,is granola ai free,390.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Greptile,产品主页,Greptile,Greptile,True,P-Greptile,True,待批量预筛后定批次（主打词月均≥200，KD未查）,greptile pricing,320.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Grok,产品主页,Grok,Grok,True,P-Grok,True,第1批,grok price,5400.0,0.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Groq,产品主页,Groq,AI API 平台（合规聚合/云推理）,True,P-Groq,True,第5批,groq api free tier,40.0,5.8,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Gumloop,产品主页,Gumloop,Gumloop,True,P-Gumloop,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,gumloop pricing,140.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Hailuo,产品主页,Hailuo,Hailuo,True,P-Hailuo,True,第4批,hailuo ai price,90.0,0.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Harvey,产品主页,Harvey,Harvey,True,P-Harvey,True,待批量预筛后定批次（主打词月均≥200，KD未查）,harvey ai pricing,480.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Hedra,产品主页,Hedra,Hedra,True,P-Hedra,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,hedra ai free,170.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-HeyGen,产品主页,HeyGen,HeyGen,True,P-HeyGen,True,第6批,heygen price,2400.0,38.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Higgsfield,产品主页,Higgsfield,Higgsfield,True,P-Higgsfield,True,第4批,higgsfield ai free trial,480.0,22.5,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Hostinger AI,产品主页,Hostinger AI,Hostinger AI,True,P-Hostinger AI,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,hostinger ai website builder free trial,40.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Hugging Face,产品主页,Hugging Face,AI API 平台（合规聚合/云推理）,True,P-Hugging Face,True,待批量预筛后定批次（主打词月均≥200，KD未查）,hugging face token,880.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Hume AI,产品主页,Hume AI,Hume AI,True,P-Hume AI,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-HyperWrite,产品主页,HyperWrite,HyperWrite,True,P-HyperWrite,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is hyperwrite plagiarism free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Hyperbolic,产品主页,Hyperbolic,AI API 平台（合规聚合/云推理）,True,P-Hyperbolic,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Ideogram,产品主页,Ideogram,Ideogram,True,P-Ideogram,True,第7批,ideogram price,110.0,39.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-InVideo,产品主页,InVideo,InVideo,True,P-InVideo,True,待批量预筛后定批次（主打词月均≥200，KD未查）,invideo ai free,880.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Jasper,产品主页,Jasper,Jasper,True,P-Jasper,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is jasper ai free,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-JetBrains AI,产品主页,JetBrains AI,JetBrains AI,True,P-JetBrains AI,True,第4批,jetbrains ai subscription,140.0,12.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-JetBrains Junie,产品主页,JetBrains Junie,JetBrains Junie,True,P-JetBrains Junie,True,第6批,junie jetbrains price,10.0,22.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Jina AI,产品主页,Jina AI,AI API 平台（合规聚合/云推理）,True,P-Jina AI,True,待批量预筛后定批次（主打词月均≥200，KD未查）,jina api pricing,480.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-JustDone,产品主页,JustDone,JustDone,True,P-JustDone,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Kapwing,产品主页,Kapwing,Kapwing,True,P-Kapwing,True,待批量预筛后定批次（主打词月均≥200，KD未查）,kapwing pro plan,210.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Kilo Code,产品主页,Kilo Code,Kilo Code,True,P-Kilo Code,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,kilo code free models,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Kimi,产品主页,Kimi,Kimi,True,P-Kimi,True,第2批,kimi price,1000.0,3.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Kimi Code,产品主页,Kimi Code,Kimi Code,True,P-Kimi Code,True,第6批,kimi code plans,3600.0,42.6,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Kiro,产品主页,Kiro,Kiro,True,P-Kiro,True,第3批,kiro price,1300.0,27.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Kling,产品主页,Kling,Kling,True,P-Kling,True,第6批,kling ai free,2900.0,37.6,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Krea,产品主页,Krea,Krea,True,P-Krea,True,第4批,krea price,90.0,19.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Krisp,产品主页,Krisp,Krisp,True,P-Krisp,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is krisp free,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-LTX Studio,产品主页,LTX Studio,LTX Studio,True,P-LTX Studio,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,ltx studio pricing,140.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Lambda,产品主页,Lambda,AI API 平台（合规聚合/云推理）,True,P-Lambda,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Leonardo,产品主页,Leonardo,Leonardo,True,P-Leonardo,True,第5批,leonardo.ai cost,50.0,28.5,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Let's Enhance,产品主页,Let's Enhance,Let's Enhance,True,P-Let's Enhance,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,let's enhance free,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Lindy,产品主页,Lindy,Lindy,True,P-Lindy,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Liner AI,产品主页,Liner AI,Liner AI,True,P-Liner AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,liner ai free for students,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-LiteLLM,产品主页,LiteLLM,AI API 平台（合规聚合/云推理）,True,P-LiteLLM,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,litellm price,170.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Llama,产品主页,Llama,Llama,True,P-Llama,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Lovable,产品主页,Lovable,Lovable,True,P-Lovable,True,第4批,lovable student discount,390.0,22.1,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Lovart,产品主页,Lovart,Lovart,True,P-Lovart,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,lovart ai free,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Luma,产品主页,Luma,Luma,True,P-Luma,True,第5批,luma ai subscription price,10.0,20.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-MagicSchool,产品主页,MagicSchool,MagicSchool,True,P-MagicSchool,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Magnific,产品主页,Magnific,Magnific,True,P-Magnific,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,magnific ai free,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Manus,产品主页,Manus,Manus,True,P-Manus,True,待批量预筛后定批次（主打词月均≥200，KD未查）,manus price,880.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-MaxAI,产品主页,MaxAI,MaxAI,True,P-MaxAI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,maxai free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Mem,产品主页,Mem,Mem,True,P-Mem,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,mem.ai pricing,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Merlin,产品主页,Merlin,Merlin,True,P-Merlin,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,merlin ai pricing,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Meshy,产品主页,Meshy,Meshy,True,P-Meshy,True,待批量预筛后定批次（主打词月均≥200，KD未查）,is meshy ai free,720.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Meta AI,产品主页,Meta AI,Meta AI,True,P-Meta AI,True,待批量预筛后定批次（主打词月均≥200，KD未查）,is meta ai free,1000.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Microsoft Copilot 个人版,产品主页,Microsoft Copilot 个人版,Microsoft Copilot,True,P-Microsoft Copilot 个人版,True,第4批,microsoft copilot pro pricing,1600.0,25.6,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Microsoft Designer,产品主页,Microsoft Designer,Microsoft Designer,True,P-Microsoft Designer,True,待批量预筛后定批次（主打词月均≥200，KD未查）,is microsoft designer free,260.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Midjourney,产品主页,Midjourney,Midjourney,True,P-Midjourney,True,第3批,midjourney costs,590.0,2.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-MiniMax,产品主页,MiniMax,MiniMax,True,P-MiniMax,True,第3批,minimax price,390.0,0.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Mistral,产品主页,Mistral,Mistral,True,P-Mistral,True,第5批,mistral ai plan,10.0,2.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Mistral API,产品主页,Mistral API,AI API 平台（合规聚合/云推理）,True,P-Mistral API,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,mistral api pricing,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Modal,产品主页,Modal,AI API 平台（合规聚合/云推理）,True,P-Modal,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Monica,产品主页,Monica,Monica,True,P-Monica,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Motion,产品主页,Motion,Motion,True,P-Motion,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,motion ai plans,170.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Mubert,产品主页,Mubert,Mubert,True,P-Mubert,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is mubert free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Mureka,产品主页,Mureka,Mureka,True,P-Mureka,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,mureka ai pricing,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Murf,产品主页,Murf,Murf,True,P-Murf,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,murf ai pricing,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Napkin AI,产品主页,Napkin AI,Napkin AI,True,P-Napkin AI,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Nebius AI Studio,产品主页,Nebius AI Studio,AI API 平台（合规聚合/云推理）,True,P-Nebius AI Studio,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,nebius ai studio promo code,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-NightCafe,产品主页,NightCafe,NightCafe,True,P-NightCafe,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,nightcafe ai free,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-NoteGPT,产品主页,NoteGPT,NoteGPT,True,P-NoteGPT,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,notegpt free quota,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-NotebookLM,产品主页,NotebookLM,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,google ai ultra notebooklm limits,10.0,46.0,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Notion AI,产品主页,Notion AI,Notion AI,True,P-Notion AI,True,第6批,notion ai price,1300.0,33.8,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Notta,产品主页,Notta,Notta,True,P-Notta,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,notta pricing,40.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Novita AI,产品主页,Novita AI,AI API 平台（合规聚合/云推理）,True,P-Novita AI,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-OpenArt,产品主页,OpenArt,OpenArt,True,P-OpenArt,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-OpenCode,产品主页,OpenCode,OpenCode,True,P-OpenCode,True,第4批,opencode pricing,590.0,25.9,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-OpenRouter,产品主页,OpenRouter,AI API 平台（合规聚合/云推理）,True,P-OpenRouter,True,第8批,openrouter free models,2900.0,36.7,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-OpusClip,产品主页,OpusClip,OpusClip,True,P-OpusClip,True,待批量预筛后定批次（主打词月均≥200，KD未查）,opus clip free,320.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Originality.ai,产品主页,Originality.ai,Originality.ai,True,P-Originality.ai,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Otter,产品主页,Otter,Otter,True,P-Otter,True,待批量预筛后定批次（主打词月均≥200，KD未查）,otter price,880.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Perchance,产品主页,Perchance,Perchance,True,P-Perchance,True,待批量预筛后定批次（主打词月均≥200，KD未查）,perchance ai pro,3600.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Perplexity,产品主页,Perplexity,Perplexity,True,P-Perplexity,True,第1批,perplexity pricing,2900.0,10.8,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Phind,产品主页,Phind,Phind,True,P-Phind,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,phind ai free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Photoroom,产品主页,Photoroom,Photoroom,True,P-Photoroom,True,待批量预筛后定批次（主打词月均≥200，KD未查）,is photoroom free,390.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Pi,产品主页,Pi,Pi,True,P-Pi,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Picsart,产品主页,Picsart,Picsart,True,P-Picsart,True,待批量预筛后定批次（主打词月均≥200，KD未查）,is picsart free,1300.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Pictory,产品主页,Pictory,Pictory,True,P-Pictory,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,pictory price,140.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Pieces,产品主页,Pieces,Pieces,True,P-Pieces,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,pieces ai pricing,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Pika,产品主页,Pika,Pika,True,P-Pika,True,第4批,pika ai pricing,30.0,0.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-PixAI,产品主页,PixAI,PixAI,True,P-PixAI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is pixai free,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-PixVerse,产品主页,PixVerse,PixVerse,True,P-PixVerse,True,待批量预筛后定批次（主打词月均≥200，KD未查）,pixverse ai free,390.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Pixelcut,产品主页,Pixelcut,Pixelcut,True,P-Pixelcut,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is pixelcut free,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Plaud,产品主页,Plaud,Plaud,True,P-Plaud,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-PlayHT,产品主页,PlayHT,PlayHT,True,P-PlayHT,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,playht sign up,170.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Playground,产品主页,Playground,Playground,True,P-Playground,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,playground ai pricing,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Poe,产品主页,Poe,Poe,True,P-Poe,True,待批量预筛后定批次（主打词月均≥200，KD未查）,poe free,1900.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Pollo AI,产品主页,Pollo AI,Pollo AI,True,P-Pollo AI,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Portkey,产品主页,Portkey,AI API 平台（合规聚合/云推理）,True,P-Portkey,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Qoder,产品主页,Qoder,Qoder,True,P-Qoder,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,qoder price,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Qodo,产品主页,Qodo,Qodo,True,P-Qodo,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,qodo pricing,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Question AI,产品主页,Question AI,Question AI,True,P-Question AI,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-QuillBot,产品主页,QuillBot,QuillBot,True,P-QuillBot,True,待批量预筛后定批次（主打词月均≥200，KD未查）,quillbot free,390.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Qwen,产品主页,Qwen,Qwen,True,P-Qwen,True,第3批,qwen price,480.0,4.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Read AI,产品主页,Read AI,Read AI,True,P-Read AI,True,待批量预筛后定批次（主打词月均≥200，KD未查）,read ai pricing,210.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Recraft,产品主页,Recraft,Recraft,True,P-Recraft,True,第7批,recraft pricing,30.0,33.6,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Reface,产品主页,Reface,Reface,True,P-Reface,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Relevance AI,产品主页,Relevance AI,Relevance AI,True,P-Relevance AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,relevance ai pricing,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Replicate,产品主页,Replicate,AI API 平台（合规聚合/云推理）,True,P-Replicate,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,replicate api token,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Replit,产品主页,Replit,Replit,True,P-Replit,True,第3批,replit cost,390.0,0.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Requesty,产品主页,Requesty,AI API 平台（合规聚合/云推理）,True,P-Requesty,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,requesty ai pricing,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Resemble AI,产品主页,Resemble AI,Resemble AI,True,P-Resemble AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,resemble ai pricing,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Retell AI,产品主页,Retell AI,Retell AI,True,P-Retell AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,retell ai plans,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Reve,产品主页,Reve,Reve,True,P-Reve,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Riverside,产品主页,Riverside,Riverside,True,P-Riverside,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Roo Code,产品主页,Roo Code,Roo Code,True,P-Roo Code,True,第7批,roo code pricing,10.0,32.5,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Rork,产品主页,Rork,Rork,True,P-Rork,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,rork pricing,140.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-RunPod,产品主页,RunPod,AI API 平台（合规聚合/云推理）,True,P-RunPod,True,待批量预筛后定批次（主打词月均≥200，KD未查）,runpod pricing,590.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Runway,产品主页,Runway,Runway,True,P-Runway,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,runwayml pricing,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Rytr,产品主页,Rytr,Rytr,True,P-Rytr,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,rytr trial,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-SambaNova,产品主页,SambaNova,AI API 平台（合规聚合/云推理）,True,P-SambaNova,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,sambanova free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-SciSpace,产品主页,SciSpace,SciSpace,True,P-SciSpace,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,scispace premium,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-SeaArt,产品主页,SeaArt,SeaArt,True,P-SeaArt,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is seaart ai free,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-SenseTime,产品主页,SenseTime,SenseTime,True,P-SenseTime,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,sensetime price,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Sider,产品主页,Sider,Sider,True,P-Sider,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,sider ai chrome extension free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-SiliconFlow,产品主页,SiliconFlow,AI API 平台（合规聚合/云推理）,True,P-SiliconFlow,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,siliconflow free models,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Sintra,产品主页,Sintra,Sintra,True,P-Sintra,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Skywork,产品主页,Skywork,Skywork,True,P-Skywork,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,skywork ai cancel subscription,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Sora,产品主页,Sora,Sora,True,P-Sora,True,第7批,sora pricing,880.0,38.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Soundful,产品主页,Soundful,Soundful,True,P-Soundful,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Soundraw,产品主页,Soundraw,Soundraw,True,P-Soundraw,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,soundraw free,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Speechify,产品主页,Speechify,Speechify,True,P-Speechify,True,待批量预筛后定批次（主打词月均≥200，KD未查）,speechify cost,5400.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Stability AI,产品主页,Stability AI,Stability AI,True,P-Stability AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,stability ai pricing,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Submagic,产品主页,Submagic,Submagic,True,P-Submagic,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,submagic pricing,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Suno,产品主页,Suno,Suno,True,P-Suno,True,待批量预筛后定批次（主打词月均≥200，KD未查）,suno pro plan,2400.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Superhuman,产品主页,Superhuman,Superhuman,True,P-Superhuman,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,superhuman email cost,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Synthesia,产品主页,Synthesia,Synthesia,True,P-Synthesia,True,待批量预筛后定批次（主打词月均≥200，KD未查）,synthesia pricing,390.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Tabnine,产品主页,Tabnine,Tabnine,True,P-Tabnine,True,第5批,tabnine price,30.0,9.6,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Taskade,产品主页,Taskade,Taskade,True,P-Taskade,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,taskade pricing,30.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Tensor.Art,产品主页,Tensor.Art,Tensor.Art,True,P-Tensor.Art,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Together AI,产品主页,Together AI,AI API 平台（合规聚合/云推理）,True,P-Together AI,True,待批量预筛后定批次（主打词月均≥200，KD未查）,together ai pricing,210.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Topaz Labs,产品主页,Topaz Labs,Topaz Labs,True,P-Topaz Labs,True,待批量预筛后定批次（主打词月均≥200，KD未查）,topaz labs free trial,590.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Trae,产品主页,Trae,Trae,True,P-Trae,True,第5批,trae ide pricing,10.0,0.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Turnitin,产品主页,Turnitin,Turnitin,True,P-Turnitin,True,待批量预筛后定批次（主打词月均≥200，KD未查）,turnitin ai checker for students,880.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-TypingMind,产品主页,TypingMind,TypingMind,True,P-TypingMind,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,typingmind pricing,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Udio,产品主页,Udio,Udio,True,P-Udio,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is udio free,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-VEED,产品主页,VEED,VEED,True,P-VEED,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,veed price,170.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Veo,产品主页,Veo,Google Gemini,False,CH-Google Gemini,True,降为段落（Gemini 家族砍页，不独立发布）,veo price,720.0,0.0,未核验,,,降为段落（不独立 URL）,不上线独立 URL（内容写入承载页）,否,不上线独立 URL,否
+P-Vercel AI Gateway,产品主页,Vercel AI Gateway,AI API 平台（合规聚合/云推理）,True,P-Vercel AI Gateway,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,vercel ai gateway pricing,110.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Vertex AI,产品主页,Vertex AI,AI API 平台（合规聚合/云推理）,True,P-Vertex AI,True,第7批,gemini vertex ai pricing,30.0,8.1,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Vidu,产品主页,Vidu,Vidu,True,P-Vidu,True,第5批,vidu ai pricing,30.0,16.2,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Viggle,产品主页,Viggle,Viggle,True,P-Viggle,True,待批量预筛后定批次（主打词月均≥200，KD未查）,viggle ai free,480.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Vizard,产品主页,Vizard,Vizard,True,P-Vizard,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Voyage AI,产品主页,Voyage AI,AI API 平台（合规聚合/云推理）,True,P-Voyage AI,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,voyage ai pricing,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Vozo,产品主页,Vozo,Vozo,True,P-Vozo,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,vozo ai free,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Warp,产品主页,Warp,Warp,True,P-Warp,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-WellSaid,产品主页,WellSaid,WellSaid,True,P-WellSaid,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,wellsaid pricing,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Windsurf,产品主页,Windsurf,Windsurf,True,P-Windsurf,True,第3批,windsurf price,590.0,24.4,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-Wispr Flow,产品主页,Wispr Flow,Wispr Flow,True,P-Wispr Flow,True,待批量预筛后定批次（主打词月均≥200，KD未查）,wispr flow pricing,1900.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Wix AI,产品主页,Wix AI,Wix AI,True,P-Wix AI,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,wix ai website builder free plan,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Wolfram,产品主页,Wolfram,Wolfram,True,P-Wolfram,True,待批量预筛后定批次（主打词月均≥200，KD未查）,wolfram alpha free,590.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Wordtune,产品主页,Wordtune,Wordtune,True,P-Wordtune,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,wordtune free,50.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-WorkBuddy,产品主页,WorkBuddy,WorkBuddy,True,P-WorkBuddy,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,workbuddy pricing,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Writesonic,产品主页,Writesonic,Writesonic,True,P-Writesonic,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,writesonic price,90.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-You.com,产品主页,You.com,You.com,True,P-You.com,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,you.com pricing,30.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Zed,产品主页,Zed,Zed,True,P-Zed,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,zed student,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-Zencoder,产品主页,Zencoder,Zencoder,True,P-Zencoder,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,zencoder pricing,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-fal.ai,产品主页,fal.ai,AI API 平台（合规聚合/云推理）,True,P-fal.ai,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,fal.ai pricing,170.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-getimg.ai,产品主页,getimg.ai,getimg.ai,True,P-getimg.ai,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,getimg.ai free credits,10.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-n8n,产品主页,n8n,n8n,True,P-n8n,True,待批量预筛后定批次（主打词月均≥200，KD未查）,n8n prices,3600.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-tl;dv,产品主页,tl;dv,tl;dv,True,P-tl;dv,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,tl dv free ai note taker,140.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-v0,产品主页,v0,v0,True,P-v0,True,第4批,v0 pricing,210.0,12.0,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-文心 ERNIE,产品主页,文心 ERNIE,文心 ERNIE,True,P-文心 ERNIE,True,第5批,qianfan price,10.0,20.5,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-文心快码 Comate,产品主页,文心快码 Comate,文心快码 Comate,True,P-文心快码 Comate,False,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-混元 Hunyuan,产品主页,混元 Hunyuan,混元 Hunyuan,True,P-混元 Hunyuan,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,is hunyuan 3d free,20.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-豆包 Doubao,产品主页,豆包 Doubao,豆包 Doubao,True,P-豆包 Doubao,True,第7批,doubao coding plan,30.0,31.3,未核验,,,打词页（核验通过并上线后）,索引,是（六字段核验通过并上线后）,noindex / 不上线（六字段尚未核验）,否
+P-通义万相 Wan,产品主页,通义万相 Wan,通义万相 Wan,True,P-通义万相 Wan,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,wan video ai free,30.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-通义灵码 Lingma,产品主页,通义灵码 Lingma,通义灵码 Lingma,True,P-通义灵码 Lingma,True,信息完整页（记录保留，当前 noindex / 不上线，不进 sitemap）,,,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
+P-阿里云百炼 Model Studio,产品主页,阿里云百炼 Model Studio,AI API 平台（合规聚合/云推理）,True,P-阿里云百炼 Model Studio,True,低量分流（主打词月均<200，不查KD；作段落或信息层）,alibaba cloud model studio coding plan,70.0,,未核验,,,待核验页,核验通过后改「已核验信息页」：索引 + sitemap；未核验则 noindex / 不上线,否（未核验不得进入）,noindex / 不上线,否
