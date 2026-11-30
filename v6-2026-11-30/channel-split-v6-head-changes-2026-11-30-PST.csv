@@ -1,0 +1,146 @@
+﻿页面ID,v6层级,页面,v5主打词,v5主打词美区,v5主打词KD,v6主打词,v6主打词美区,v6主打词KD,主打词类型,变化原因,v6处理
+COL-ChatGPT·学生/教育,栏目（频道页内模块，不单独发 URL）,ChatGPT·学生/教育,chat gpt review for students,10.0,39.2,chatgpt student discount,6600.0,66.7,优惠词,优惠词达标（≥200）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,沿用 v4：页内模块
+COL-Firebase Studio（价格/套餐/免费档/免费额度/免费API/品牌/导航）,栏目（频道页内模块，不单独发 URL）,Firebase Studio（价格/套餐/免费档/免费额度/免费API/品牌/导航）,firebase studio pricing,70.0,,firebase studio,8100.0,,品牌词,品牌词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Gemini / Google AI 订阅·优惠码/折扣,栏目（频道页内模块，不单独发 URL）,Gemini / Google AI 订阅·优惠码/折扣,google ai ultra discount,110.0,45.0,google ai pro discount,480.0,,优惠词,优惠词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Gemini / Google AI 订阅·免费档/免费额度/免费API,栏目（频道页内模块，不单独发 URL）,Gemini / Google AI 订阅·免费档/免费额度/免费API,google ai ultra free,140.0,43.0,google ai pro free,480.0,,优惠词,优惠词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Gemini / Google AI 订阅·新用户/首月,栏目（频道页内模块，不单独发 URL）,Gemini / Google AI 订阅·新用户/首月,gemini login my account sign up,10.0,,gemini google sign up,10.0,,优惠词,低于门槛 200：最佳词 达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Gemini CLI（价格/套餐/免费档/免费额度/免费API/品牌/导航）,栏目（频道页内模块，不单独发 URL）,Gemini CLI（价格/套餐/免费档/免费额度/免费API/品牌/导航）,gemini cli free tier,140.0,34.7,gemini cli pricing,480.0,68.4,优惠词,优惠词达标（≥200）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,沿用 v4：页内模块
+COL-Gemini Code Assist（价格/套餐/免费档/免费额度/免费API/免费试用/品牌/导航/学生/教育）,栏目（频道页内模块，不单独发 URL）,Gemini Code Assist（价格/套餐/免费档/免费额度/免费API/免费试用/品牌/导航/学生/教育）,gemini code assist standard pricing,50.0,48.3,gemini code assist pricing,390.0,51.3,优惠词,优惠词达标（≥200）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,沿用 v4：页内模块
+COL-Google Jules（价格/套餐/免费档/免费额度/免费API/品牌/导航）,栏目（频道页内模块，不单独发 URL）,Google Jules（价格/套餐/免费档/免费额度/免费API/品牌/导航）,google jules pricing,20.0,,google jules,3600.0,,品牌词,品牌词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Google Whisk（价格/套餐/免费档/免费额度/免费API/品牌/导航/新用户/首月）,栏目（频道页内模块，不单独发 URL）,Google Whisk（价格/套餐/免费档/免费额度/免费API/品牌/导航/新用户/首月）,whisk google ai free,90.0,,google whisk,12100.0,,品牌词,品牌词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-NotebookLM（价格/套餐/免费档/免费额度/免费API/品牌/导航/学生/教育/新用户/首月）,栏目（频道页内模块，不单独发 URL）,NotebookLM（价格/套餐/免费档/免费额度/免费API/品牌/导航/学生/教育/新用户/首月）,google ai ultra notebooklm limits,10.0,46.0,is notebooklm free,4400.0,,优惠词,优惠词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-OpenAI API·免费档/免费额度/免费API,栏目（频道页内模块，不单独发 URL）,OpenAI API·免费档/免费额度/免费API,openai api free tier,110.0,47.4,openai api credits,1000.0,,优惠词,优惠词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Kimi·价格/套餐,栏目（频道页内模块，不单独发 URL）,Kimi·价格/套餐,moonshot ai price,110.0,8.7,kimi k2 pricing,260.0,41.7,优惠词,优惠词达标（≥200）；KD≤50 内「月搜÷(KD+10)×相关性」最高,沿用 v4：页内模块
+COL-Cursor·学生/教育,栏目（频道页内模块，不单独发 URL）,Cursor·学生/教育,cursor ai free for students,110.0,21.8,cursor student,4400.0,,优惠词,优惠词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Midjourney·免费试用,栏目（频道页内模块，不单独发 URL）,Midjourney·免费试用,does midjourney have a free trial,170.0,37.2,midjourney free trial,590.0,64.8,优惠词,优惠词达标（≥200）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,沿用 v4：页内模块
+COL-HeyGen·免费档/免费额度/免费API,栏目（频道页内模块，不单独发 URL）,HeyGen·免费档/免费额度/免费API,heygen free plan,140.0,46.5,is heygen free,320.0,,优惠词,优惠词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Higgsfield·免费档/免费额度/免费API,栏目（频道页内模块，不单独发 URL）,Higgsfield·免费档/免费额度/免费API,higgsfield free plan,50.0,22.5,higgsfield ai free,2400.0,,优惠词,优惠词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+COL-Notion AI·学生/教育,栏目（频道页内模块，不单独发 URL）,Notion AI·学生/教育,notion ai student discount,90.0,21.5,notion for students,1600.0,,优惠词,优惠词达标（≥200）；达标词 KD 全未查，按 月搜×相关性 暂定,沿用 v4：页内模块
+PP-AI21,内页（产品主页）,AI21,ai21 pricing,10.0,,ai21 labs,880.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Anyscale,内页（产品主页）,Anyscale,anyscale pricing,50.0,37.4,anyscale,4400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Azure AI Foundry,内页（产品主页）,Azure AI Foundry,azure ai foundry claude pricing,10.0,50.2,azure ai foundry price,720.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-BytePlus ModelArk,内页（产品主页）,BytePlus ModelArk,byteplus modelark coding plan,10.0,,byteplus modelark,170.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Cerebras,内页（产品主页）,Cerebras,cerebras coding plan,50.0,14.3,cerebras pricing,260.0,51.3,优惠词,优惠词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Chutes,内页（产品主页）,Chutes,is chutes ai free,30.0,,chutes ai,2900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Cloudflare Workers AI,内页（产品主页）,Cloudflare Workers AI,cloudflare workers ai pricing,90.0,,cloudflare workers ai,1000.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Cohere,内页（产品主页）,Cohere,cohere pricing,90.0,43.4,cohere ai,3600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-DeepInfra,内页（产品主页）,DeepInfra,deepinfra pricing,50.0,,deepinfra,4400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Eden AI,内页（产品主页）,Eden AI,eden ai world cancel subscription,50.0,,eden ai,1300.0,,品牌词,v5 需复核的同名主打词，v6 剔同名词后重选；品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Featherless,内页（产品主页）,Featherless,is featherless ai free,10.0,,featherless ai,1300.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Mistral API,内页（产品主页）,Mistral API,mistral api pricing,110.0,,mistral api,880.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Modal,内页（产品主页）,Modal,multi-modal ai,3600.0,,modal ai,2900.0,,品牌词,v5 需复核的同名主打词，v6 剔同名词后重选；品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Nebius AI Studio,内页（产品主页）,Nebius AI Studio,nebius ai studio promo code,10.0,,nebius cloud,320.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Novita AI,内页（产品主页）,Novita AI,novita solutions,8100.0,,novita ai,1000.0,,品牌词,v5 需复核的同名主打词，v6 剔同名词后重选；品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Portkey,内页（产品主页）,Portkey,portkey pricing,50.0,,portkey-ai,720.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Replicate,内页（产品主页）,Replicate,replicate api token,70.0,,replicate,33100.0,71.4,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Requesty,内页（产品主页）,Requesty,requesty ai pricing,10.0,,requesty ai,170.0,,品牌词,"人工改主打词：裸词 requesty 90,500 无前十证据、与 requesty ai（170）差 500 倍，疑似 request 拼写变体，改用 requesty ai",保留独立 URL
+PP-SambaNova,内页（产品主页）,SambaNova,sambanova free,10.0,,sambanova api key,210.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-SiliconFlow,内页（产品主页）,SiliconFlow,siliconflow free models,20.0,,siliconflow,2900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Vercel AI Gateway,内页（产品主页）,Vercel AI Gateway,vercel ai gateway pricing,110.0,,vercel ai gateway,2900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Vertex AI,内页（产品主页）,Vertex AI,gemini vertex ai pricing,30.0,8.1,vertex ai price,390.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Voyage AI,内页（产品主页）,Voyage AI,voyage ai pricing,90.0,,voyage ai,4400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-阿里云百炼 Model Studio,内页（产品主页）,阿里云百炼 Model Studio,alibaba cloud model studio coding plan,70.0,,dashscope,1000.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-AIVA,内页（产品主页）,AIVA,aiva gratis,10.0,,aiva ai music generator,1000.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Abacus ChatLLM,内页（产品主页）,Abacus ChatLLM,chatllm abacus ai free,70.0,,abacus ai,22200.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Aider,内页（产品主页）,Aider,free printable first aider signs,110.0,,aider ai,1000.0,,品牌词,v5 需复核的同名主打词，v6 剔同名词后重选；品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Anything (Create),内页（产品主页）,Anything (Create),create anything ai free,50.0,,create anything app,320.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Beautiful.ai,内页（产品主页）,Beautiful.ai,beautiful.ai promo code,110.0,,beautiful.ai,12100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Captions,内页（产品主页）,Captions,captions ai pricing,140.0,57.1,captions free,390.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Cartesia,内页（产品主页）,Cartesia,cartesia pricing,140.0,,cartesia,8100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Cici AI,内页（产品主页）,Cici AI,cici ai image free,10.0,,cici ai,720.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Civitai,内页（产品主页）,Civitai,is civitai free,90.0,,civitai,110000.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-ClickUp Brain,内页（产品主页）,ClickUp Brain,clickup brain pricing,90.0,,clickup ai,1300.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Cline,内页（产品主页）,Cline,cline free models,110.0,,cline,22200.0,53.5,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Clipdrop,内页（产品主页）,Clipdrop,clipdrop price,10.0,,clipdrop text remover,2900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-CodeBuddy,内页（产品主页）,CodeBuddy,is codebuddy free,10.0,,codebuddy,9900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Cody,内页（产品主页）,Cody,cody sourcegraph pricing,10.0,16.9,sourcegraph cody,590.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Colossyan,内页（产品主页）,Colossyan,colossyan pricing,30.0,,colossyan,1900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Consensus,内页（产品主页）,Consensus,is consensus ai free,110.0,,consensus ai,18100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Continue,产品卡片（并入上级页，不单独发 URL）,Continue,continue dev vs roo code,10.0,,kilo code vs continue dev,10.0,,品牌词,低于门槛 150：最佳词 达标词 KD 全未查，按 月搜×相关性 暂定,v6 合并：最佳主打词 kilo code vs continue dev（10）<150，并入 HUB-产品地图 作产品卡片/覆盖
+PP-Coze,内页（产品主页）,Coze,coze pricing,10.0,24.9,coze,12100.0,57.3,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Creatify,内页（产品主页）,Creatify,creatify pricing,140.0,,creatify,8100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-D-ID,内页（产品主页）,D-ID,studio d-id free,10.0,,d-id,201000.0,66.4,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Dia Browser,内页（产品主页）,Dia Browser,dia browser pricing,90.0,,dia browser,9900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Dify,内页（产品主页）,Dify,dify pricing,30.0,,dify,14800.0,38.0,品牌词,品牌词达标（≥150）；KD≤50 内「月搜÷(KD+10)×相关性」最高,保留独立 URL
+PP-Elicit,内页（产品主页）,Elicit,elicit ai free,50.0,,elicit ai,6600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Emergent,内页（产品主页）,Emergent,emergent ai free credits,50.0,,emergent ai,22200.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-FLUX,内页（产品主页）,FLUX,flux ai cost,40.0,0.0,black forest labs,5400.0,,品牌词,人工改主打词：flux ai 前十第 1 是 flux.ai（PCB 设计 AI，同名），不是 BFL 的 FLUX；改用 black forest labs,保留独立 URL
+PP-Factory Droid,内页（产品主页）,Factory Droid,factory droid free,10.0,,factory droid,1900.0,,品牌词,人工改主打词：factory ai 太泛（无前十证据，可能指工厂 AI），改用 factory droid,保留独立 URL
+PP-Fellou,内页（产品主页）,Fellou,is fellou ai free,10.0,,fellou,590.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Felo,内页（产品主页）,Felo,is felo ai free,10.0,,felo ai,2900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Fireflies,内页（产品主页）,Fireflies,fireflies ai free,50.0,,fireflies ai,27100.0,67.1,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Fliki,内页（产品主页）,Fliki,fliki ai free,50.0,,fliki ai,3600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Flowith,内页（产品主页）,Flowith,flowith ai pricing,20.0,,flowith,9900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Fotor,内页（产品主页）,Fotor,fotor gratis,590.0,,fotor background remover,720.0,58.2,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Freepik,内页（产品主页）,Freepik,freepik ai free,50.0,,freepik ai,6600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Genmo,内页（产品主页）,Genmo,genmo ai free,20.0,,genmo ai,720.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-GitLab Duo,内页（产品主页）,GitLab Duo,gitlab duo pricing,140.0,,gitlab duo,2400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Gumloop,内页（产品主页）,Gumloop,gumloop pricing,140.0,,gumloop,9900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Hailuo,内页（产品主页）,Hailuo,hailuo ai price,90.0,0.0,hailuo ai free,390.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-HyperWrite,内页（产品主页）,HyperWrite,is hyperwrite plagiarism free,10.0,,hyperwrite,5400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Ideogram,内页（产品主页）,Ideogram,ideogram price,110.0,39.9,ideogram ai free,260.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Jasper,内页（产品主页）,Jasper,is jasper ai free,50.0,,jasper ai,14800.0,55.4,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-JetBrains AI,内页（产品主页）,JetBrains AI,jetbrains ai subscription,140.0,12.3,jetbrains ai,1000.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-JetBrains Junie,内页（产品主页）,JetBrains Junie,junie jetbrains price,10.0,22.9,junie ai,260.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Krea,内页（产品主页）,Krea,krea price,90.0,19.9,krea ai free,210.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Krisp,内页（产品主页）,Krisp,is krisp free,110.0,,krisp ai,2900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-LTX Studio,内页（产品主页）,LTX Studio,ltx studio pricing,140.0,,ltx studio,12100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Leonardo,内页（产品主页）,Leonardo,leonardo.ai cost,50.0,28.5,leonardo.ai pricing,320.0,50.8,优惠词,优惠词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Let's Enhance,内页（产品主页）,Let's Enhance,let's enhance free,20.0,,let's enhance,4400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Liner AI,内页（产品主页）,Liner AI,liner ai free for students,10.0,,liner ai,5400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Lovart,内页（产品主页）,Lovart,lovart ai free,90.0,,lovart ai,14800.0,12.9,品牌词,品牌词达标（≥150）；KD≤50 内「月搜÷(KD+10)×相关性」最高,保留独立 URL
+PP-Luma,内页（产品主页）,Luma,luma ai subscription price,10.0,20.4,luma ai dream machine free,210.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Magnific,内页（产品主页）,Magnific,magnific ai free,90.0,,magnific ai,6600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-MaxAI,内页（产品主页）,MaxAI,maxai free,10.0,,maxai,1000.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Mem,内页（产品主页）,Mem,mem.ai pricing,20.0,,mem ai,2400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Merlin,内页（产品主页）,Merlin,merlin ai pricing,20.0,,merlin ai,12100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Mistral,内页（产品主页）,Mistral,mistral ai plan,10.0,2.3,mistral ai,22200.0,65.0,品牌词,人工改主打词：mistral ia 是西/法语拼法，同量级下改用 mistral ai,保留独立 URL
+PP-Mubert,内页（产品主页）,Mubert,is mubert free,10.0,,mubert ai,320.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Murf,内页（产品主页）,Murf,murf ai pricing,70.0,,murf ai,5400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-NightCafe,内页（产品主页）,NightCafe,nightcafe ai free,20.0,,nightcafe,33100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Notta,内页（产品主页）,Notta,notta pricing,40.0,,notta ai,3600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-OpusClip,内页（产品主页）,OpusClip,opusclip pricing,320.0,,opus clip free,320.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Phind,内页（产品主页）,Phind,phind ai free,10.0,,phind,2400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Pictory,内页（产品主页）,Pictory,pictory price,140.0,,pictory,9900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Pieces,内页（产品主页）,Pieces,pieces ai pricing,10.0,,pieces ai,170.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Pika,内页（产品主页）,Pika,pika ai pricing,30.0,0.0,pika,110000.0,51.8,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-PixAI,内页（产品主页）,PixAI,is pixai free,70.0,,pixai,110000.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Pixelcut,内页（产品主页）,Pixelcut,is pixelcut free,110.0,,pixelcut,18100.0,32.4,品牌词,品牌词达标（≥150）；KD≤50 内「月搜÷(KD+10)×相关性」最高,保留独立 URL
+PP-Playground,内页（产品主页）,Playground,playground ai pricing,70.0,,playground ai,14800.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Qodo,内页（产品主页）,Qodo,qodo pricing,50.0,,qodo,2900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Recraft,内页（产品主页）,Recraft,recraft pricing,30.0,33.6,recraft ai,6600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Relevance AI,内页（产品主页）,Relevance AI,relevance ai pricing,70.0,,relevance ai,4400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Resemble AI,内页（产品主页）,Resemble AI,resemble ai pricing,20.0,,resemble ai,2400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Roo Code,内页（产品主页）,Roo Code,roo code pricing,10.0,32.5,roo code,3600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Rork,内页（产品主页）,Rork,rork pricing,140.0,,rork ai,6600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Runway,内页（产品主页）,Runway,runway gen-3 free,140.0,,runway ai,40500.0,84.6,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-Rytr,内页（产品主页）,Rytr,rytr trial,10.0,,rytr,1900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-SciSpace,内页（产品主页）,SciSpace,scispace premium,110.0,,scispace,9900.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-SeaArt,内页（产品主页）,SeaArt,is seaart ai free,110.0,,seaart ai,33100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Sider,内页（产品主页）,Sider,sider ai chrome extension free,10.0,,sider ai,2400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Skywork,内页（产品主页）,Skywork,skywork ai cancel subscription,90.0,,skywork ai,4400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Soundraw,内页（产品主页）,Soundraw,soundraw free,10.0,,soundraw,3600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Stability AI,内页（产品主页）,Stability AI,stability ai pricing,20.0,,stability ai,5400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Submagic,内页（产品主页）,Submagic,submagic pricing,90.0,,submagic,6600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Superhuman,内页（产品主页）,Superhuman,superhuman email cost,50.0,,superhuman ai,12100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Tabnine,内页（产品主页）,Tabnine,tabnine price,30.0,9.6,tabnine,2400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Taskade,内页（产品主页）,Taskade,taskade pricing,30.0,,taskade,3600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Trae,内页（产品主页）,Trae,trae ide pricing,10.0,0.0,trae,27100.0,62.1,品牌词,品牌词达标（≥150）；无 KD≤50 词，取 KD>50 中加权分最高（高KD兜底）,保留独立 URL
+PP-TypingMind,内页（产品主页）,TypingMind,typingmind pricing,20.0,,typingmind,2400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Udio,内页（产品主页）,Udio,is udio free,90.0,,udio,27100.0,38.3,品牌词,品牌词达标（≥150）；KD≤50 内「月搜÷(KD+10)×相关性」最高,保留独立 URL
+PP-VEED,内页（产品主页）,VEED,veed io free ai video generator,210.0,,veed price,170.0,,优惠词,优惠词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Vidu,内页（产品主页）,Vidu,vidu ai pricing,30.0,16.2,vidu ai,18100.0,48.6,品牌词,"人工改主打词：vidu a i 是同量分组里的拼写变体（KD 25），改用正写 vidu ai（同组同量 18,100，KD 48.6），不靠错拼词压 KD",保留独立 URL
+PP-Vozo,内页（产品主页）,Vozo,vozo ai free,20.0,,vozo ai,1600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-WellSaid,内页（产品主页）,WellSaid,wellsaid pricing,20.0,,wellsaid,4400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Wordtune,内页（产品主页）,Wordtune,wordtune free,50.0,,wordtune,12100.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-WorkBuddy,内页（产品主页）,WorkBuddy,workbuddy pricing,10.0,,workbuddy,49500.0,43.6,品牌词,品牌词达标（≥150）；KD≤50 内「月搜÷(KD+10)×相关性」最高,保留独立 URL
+PP-Writesonic,内页（产品主页）,Writesonic,writesonic price,90.0,,writesonic,3600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-You.com,内页（产品主页）,You.com,you.com pricing,30.0,,you.com ai,720.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-Zencoder,内页（产品主页）,Zencoder,zencoder pricing,70.0,,zencoder,1000.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-getimg.ai,内页（产品主页）,getimg.ai,getimg.ai free credits,10.0,,getimg.ai,1600.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-tl;dv,内页（产品主页）,tl;dv,tl dv free ai note taker,140.0,,tl dv,2400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-文心 ERNIE,内页（产品主页）,文心 ERNIE,qianfan price,10.0,20.5,ernie ai,720.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-文心快码 Comate,产品卡片（并入上级页，不单独发 URL）,文心快码 Comate,comate meaning,70.0,,baidu comate,30.0,,品牌词,v5 需复核的同名主打词，v6 剔同名词后重选；低于门槛 150：最佳词 达标词 KD 全未查，按 月搜×相关性 暂定,v6 合并：最佳主打词 baidu comate（30）<150，并入 HUB-产品地图 作产品卡片/覆盖
+PP-混元 Hunyuan,内页（产品主页）,混元 Hunyuan,is hunyuan 3d free,20.0,,hunyuan,4400.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL
+PP-豆包 Doubao,内页（产品主页）,豆包 Doubao,doubao 1.5 pro price,10.0,1.4,doubao,27100.0,30.0,品牌词,品牌词达标（≥150）；KD≤50 内「月搜÷(KD+10)×相关性」最高,保留独立 URL
+PP-通义万相 Wan,内页（产品主页）,通义万相 Wan,wan video ai free,30.0,,wan 2.2,14800.0,,品牌词,品牌词达标（≥150）；达标词 KD 全未查，按 月搜×相关性 暂定,保留独立 URL

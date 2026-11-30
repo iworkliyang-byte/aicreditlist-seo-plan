@@ -1,0 +1,98 @@
+﻿发布序号,批次,KD档,页面ID,v6层级,页面,上级URL页,上线主打词,上线主打词美区,上线主打词KD,v6主打词,v6主打词美区,v6主打词KD,主打词类型,可选KD30内过渡词,页面去重美区,v4波次,说明
+1,第1批,A 低 KD（≤30）,HOME,首页,首页（Free Trials 清单）,,ai free trial,880.0,15.3,ai free trial,880.0,15.3,类别词,,0.0,上线周,
+2,第1批,A 低 KD（≤30）,CH-Claude,频道（产品家族）,Claude,首页,claude price,49500.0,0.0,claude price,49500.0,0.0,优惠词,,12310430.0,第一波（第1–4周，发布顺序第2）,
+3,第1批,A 低 KD（≤30）,CH-OpenAI API,频道（产品家族）,OpenAI API,首页,openai api price,12100.0,0.0,openai api price,12100.0,0.0,优惠词,,206440.0,第一波（第1–4周，发布顺序第5）,
+4,第1批,A 低 KD（≤30）,CH-GitHub Copilot,频道（产品家族）,GitHub Copilot,首页,github copilot price,8100.0,24.3,github copilot price,8100.0,24.3,优惠词,,199590.0,第一波（第1–4周，发布顺序第6）,
+5,第1批,A 低 KD（≤30）,CH-Perplexity,频道（产品家族）,Perplexity,首页,perplexity pricing,2900.0,10.8,perplexity pricing,2900.0,10.8,优惠词,,1667980.0,第一波（第1–4周，发布顺序第4）,
+6,第1批,A 低 KD（≤30）,COL-Claude Code（价格/套餐/免费档/免费额度/免费API/品牌/导航）,栏目,Claude Code（价格/套餐/免费档/免费额度/免费API/品牌/导航）,CH-Claude,claude coding pricing,33100.0,5.1,claude coding pricing,33100.0,5.1,优惠词,,1241430.0,第一波（随频道页上线，作页内模块）,
+7,第1批,A 低 KD（≤30）,COL-Claude 订阅·免费档/免费额度/免费API,栏目,Claude 订阅·免费档/免费额度/免费API,CH-Claude,claude usage,27100.0,25.6,claude usage,27100.0,25.6,优惠词,,116250.0,第一波（随频道页上线，作页内模块）,
+8,第1批,A 低 KD（≤30）,COL-Claude API（价格/套餐/免费档/免费额度/免费API/品牌/导航）,栏目,Claude API（价格/套餐/免费档/免费额度/免费API/品牌/导航）,CH-Claude,claude api price,8100.0,26.2,claude api price,8100.0,26.2,优惠词,,168400.0,第一波（随频道页上线，作页内模块）,
+9,第1批,A 低 KD（≤30）,COL-GitHub Copilot·价格/套餐,栏目,GitHub Copilot·价格/套餐,CH-GitHub Copilot,github copilot pro price,1900.0,22.0,github copilot pro price,1900.0,22.0,优惠词,,7950.0,第一波（随频道页上线，作页内模块）,
+10,第1批,A 低 KD（≤30）,COL-OpenAI（其他）（价格/套餐/品牌/导航）,栏目,OpenAI（其他）（价格/套餐/品牌/导航）,CH-OpenAI API,openai subscriptions,1900.0,25.1,openai subscriptions,1900.0,25.1,优惠词,,1984720.0,第一波（随频道页上线，作页内模块）,
+11,第2批,A 低 KD（≤30）,COL-OpenAI API·价格/套餐,栏目,OpenAI API·价格/套餐,CH-OpenAI API,openai api price calculator,720.0,15.1,openai api price calculator,720.0,15.1,优惠词,,3190.0,第一波（随频道页上线，作页内模块）,
+12,第2批,A 低 KD（≤30）,COL-Perplexity·价格/套餐,栏目,Perplexity·价格/套餐,CH-Perplexity,perplexity pro cost,880.0,22.3,perplexity pro subscription,2400.0,37.0,优惠词,,11600.0,第一波（随频道页上线，作页内模块）,"主打词 perplexity pro subscription（2,400 / KD 37）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回"
+13,第2批,A 低 KD（≤30）,HUB-免费额度,频道（优惠类型）,Free AI Credits & Tokens（免费额度）,首页,free ai credits,110.0,24.8,free ai credits,110.0,24.8,类别词,,0.0,第一波后（第5周，需≥8张卡片）,
+14,第2批,A 低 KD（≤30）,CH-Microsoft Copilot,频道（产品家族）,Microsoft Copilot,首页,microsoft 365 copilot price,6600.0,11.0,microsoft 365 copilot price,6600.0,11.0,优惠词,,1320230.0,第二波（第一波100%收录后，约5–10周）,
+15,第2批,A 低 KD（≤30）,CH-Cursor,频道（产品家族）,Cursor,首页,cursor price,9900.0,29.7,cursor price,9900.0,29.7,优惠词,,596410.0,第二波（第一波100%收录后，约5–10周）,
+16,第2批,A 低 KD（≤30）,CH-Kling,频道（产品家族）,Kling,首页,kling ai price,1300.0,19.5,kling ai price,1300.0,19.5,优惠词,,236580.0,第二波（第一波100%收录后，约5–10周）,
+17,第2批,A 低 KD（≤30）,COL-Perplexity·学生/教育,栏目,Perplexity·学生/教育,CH-Perplexity,perplexity pro for students,1000.0,29.6,perplexity pro for students,1000.0,29.6,优惠词,,5220.0,第二波（第一波100%收录后，约5–10周）,
+18,第2批,A 低 KD（≤30）,COL-Microsoft 365 Copilot·价格/套餐,栏目,Microsoft 365 Copilot·价格/套餐,CH-Microsoft Copilot,microsoft 365 copilot for business,14800.0,11.3,microsoft 365 copilot for business,14800.0,11.3,优惠词,,23920.0,第二波（随频道页上线，作页内模块）,
+19,第2批,A 低 KD（≤30）,COL-Cursor·价格/套餐,栏目,Cursor·价格/套餐,CH-Cursor,cursor models pricing,2400.0,3.1,cursor models pricing,2400.0,3.1,优惠词,,2400.0,第二波（随频道页上线，作页内模块）,
+20,第2批,A 低 KD（≤30）,COL-Copilot Studio（价格/套餐/免费试用/品牌/导航）,栏目,Copilot Studio（价格/套餐/免费试用/品牌/导航）,CH-Microsoft Copilot,microsoft copilot studio price,1000.0,0.0,microsoft copilot studio price,1000.0,0.0,优惠词,,52820.0,第二波（随频道页上线，作页内模块）,
+21,第3批,A 低 KD（≤30）,COL-Microsoft Copilot 个人版·价格/套餐,栏目,Microsoft Copilot 个人版·价格/套餐,CH-Microsoft Copilot,microsoft copilot pro pricing,1600.0,25.6,microsoft copilot pro subscription,6600.0,42.3,优惠词,,8600.0,第二波（随频道页上线，作页内模块）,"主打词 microsoft copilot pro subscription（6,600 / KD 42.3）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回"
+22,第3批,A 低 KD（≤30）,CH-Kimi,频道（产品家族）,Kimi,首页,kimi price,1000.0,3.9,kimi price,1000.0,3.9,优惠词,,387290.0,第3波·第一批（v3 新增频道，主打词KD≤50）,
+23,第3批,A 低 KD（≤30）,CH-Kiro,频道（产品家族）,Kiro,首页,kiro price,1300.0,27.3,kiro price,1300.0,27.3,优惠词,,88550.0,第3波·第一批（v3 新增频道，主打词KD≤50）,
+24,第3批,A 低 KD（≤30）,PP-豆包 Doubao,内页（产品主页）,豆包 Doubao,HUB-产品地图,doubao,27100.0,30.0,doubao,27100.0,30.0,品牌词,,34610.0,第3波+（每批约10页，过门禁再上）,
+25,第3批,A 低 KD（≤30）,PP-Lovart,内页（产品主页）,Lovart,HUB-产品地图,lovart ai,14800.0,12.9,lovart ai,14800.0,12.9,品牌词,,91990.0,第3波+（每批约10页，过门禁再上）,
+26,第3批,A 低 KD（≤30）,CH-Grok,频道（产品家族）,Grok,首页,grok price,5400.0,0.0,grok price,5400.0,0.0,优惠词,,4300730.0,第3波+（每批约10页，过门禁再上）,
+27,第3批,A 低 KD（≤30）,PP-CapCut,内页（产品主页）,CapCut,HUB-产品地图,is capcut free,14800.0,29.4,is capcut free,14800.0,29.4,优惠词,,1934420.0,第3波+（每批约10页，过门禁再上）,
+28,第3批,A 低 KD（≤30）,COL-Grok·价格/套餐,栏目,Grok·价格/套餐,CH-Grok,how much is grok,1600.0,21.7,grok bot pricing,5400.0,40.3,优惠词,,17370.0,第3波+（每批约10页，过门禁再上）,"主打词 grok bot pricing（5,400 / KD 40.3）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回"
+29,第3批,A 低 KD（≤30）,PP-Replit,内页（产品主页）,Replit,HUB-产品地图,replit cost,390.0,0.0,replit cost,390.0,0.0,优惠词,,267220.0,第3波+（每批约10页，过门禁再上）,
+30,第3批,A 低 KD（≤30）,PP-MiniMax,内页（产品主页）,MiniMax,HUB-产品地图,minimax price,390.0,0.3,minimax price,390.0,0.3,优惠词,,154350.0,第3波+（每批约10页，过门禁再上）,
+31,第4批,A 低 KD（≤30）,PP-Qwen,内页（产品主页）,Qwen,HUB-产品地图,qwen price,480.0,4.4,qwen price,480.0,4.4,优惠词,,276630.0,第3波+（每批约10页，过门禁再上）,
+32,第4批,A 低 KD（≤30）,PP-Sora,内页（产品主页）,Sora,HUB-产品地图,sora 2 pricing,590.0,23.2,sora pricing,880.0,38.4,优惠词,,1583370.0,第3波+（每批约10页，过门禁再上）,主打词 sora pricing（880 / KD 38.4）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回
+33,第4批,A 低 KD（≤30）,PP-Windsurf,内页（产品主页）,Windsurf,HUB-产品地图,windsurf price,590.0,24.4,windsurf price,590.0,24.4,优惠词,,80540.0,第3波+（每批约10页，过门禁再上）,
+34,第4批,A 低 KD（≤30）,PP-GLM / Z.ai,内页（产品主页）,GLM / Z.ai,HUB-产品地图,z.ai pricing,590.0,24.6,z.ai coding plan,1300.0,37.3,优惠词,,165230.0,第3波+（每批约10页，过门禁再上）,"主打词 z.ai coding plan（1,300 / KD 37.3）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回"
+35,第4批,A 低 KD（≤30）,PP-OpenCode,内页（产品主页）,OpenCode,HUB-产品地图,opencode pricing,590.0,25.9,opencode pricing,590.0,25.9,优惠词,,245590.0,第3波+（每批约10页，过门禁再上）,
+36,第4批,A 低 KD（≤30）,PP-Lovable,内页（产品主页）,Lovable,HUB-产品地图,lovable student discount,390.0,22.1,lovable student discount,390.0,22.1,优惠词,,267560.0,第3波+（每批约10页，过门禁再上）,
+37,第4批,A 低 KD（≤30）,PP-v0,内页（产品主页）,v0,HUB-产品地图,v0 pricing,210.0,12.0,v0 pricing,210.0,12.0,优惠词,,8310.0,第3波+（每批约10页，过门禁再上）,
+38,第4批,B 中 KD（30–50）,CH-Canva,频道（产品家族）,Canva,首页,canva coupons code,22200.0,43.0,canva coupons code,22200.0,43.0,优惠词,,29304050.0,第一波（第1–4周，发布顺序第1）,
+39,第4批,A 低 KD（≤30）,COL-Canva·学生/教育,栏目,Canva·学生/教育,CH-Canva,canva education,8100.0,26.4,canva student,110000.0,34.3,优惠词,,139370.0,第一波（随频道页上线，作页内模块）,"主打词 canva student（110,000 / KD 34.3）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回"
+40,第4批,A 低 KD（≤30）,COL-Canva·价格/套餐,栏目,Canva·价格/套餐,CH-Canva,canva pro subscription,18100.0,22.7,canva pro subscription,18100.0,22.7,优惠词,,70780.0,第二波（第一波100%收录后，约5–10周）,
+41,第5批,B 中 KD（30–50）,CH-ChatGPT,频道（产品家族）,ChatGPT,首页,chatgpt plans,18100.0,47.4,chatgpt plans,18100.0,47.4,优惠词,,130820890.0,第一波（第1–4周，发布顺序第3）,
+42,第5批,A 低 KD（≤30）,COL-ChatGPT·价格/套餐,栏目,ChatGPT·价格/套餐,CH-ChatGPT,how much is chatgpt,12100.0,24.5,how much is chatgpt,12100.0,24.5,优惠词,,1810010.0,第一波（随频道页上线，作页内模块）,
+43,第5批,B 中 KD（30–50）,COL-Canva·免费试用,栏目,Canva·免费试用,CH-Canva,canva pro free trial,18100.0,31.0,canva pro free trial,18100.0,31.0,优惠词,,25980.0,第一波（随频道页上线，作页内模块）,
+44,第5批,B 中 KD（30–50）,COL-Claude 订阅·价格/套餐,栏目,Claude 订阅·价格/套餐,CH-Claude,claude pro subscription,22200.0,43.8,claude pro subscription,22200.0,43.8,优惠词,,89150.0,第一波（随频道页上线，作页内模块）,
+45,第5批,B 中 KD（30–50）,COL-ChatGPT·免费试用,栏目,ChatGPT·免费试用,CH-ChatGPT,chatgpt free trial,18100.0,40.6,chatgpt free trial,18100.0,40.6,优惠词,,30520.0,第一波（随频道页上线，作页内模块）,
+46,第5批,B 中 KD（30–50）,COL-Canva·免费档/免费额度/免费API,栏目,Canva·免费档/免费额度/免费API,CH-Canva,is canva free,14800.0,43.2,is canva free,14800.0,43.2,优惠词,,46100.0,第一波（随频道页上线，作页内模块）,
+47,第5批,B 中 KD（30–50）,CH-Midjourney,频道（产品家族）,Midjourney,首页,midjourney prices,2400.0,45.6,midjourney prices,2400.0,45.6,优惠词,,558230.0,第二波（第一波100%收录后，约5–10周）,
+48,第5批,B 中 KD（30–50）,CH-Google Gemini,频道（产品家族）,Google Gemini,首页,google ai subscription,1900.0,41.5,google ai subscription,1900.0,41.5,优惠词,,38205210.0,第二波（第一波100%收录后，约5–10周）,
+49,第5批,A 低 KD（≤30）,COL-Gemini / Google AI 订阅·价格/套餐,栏目,Gemini / Google AI 订阅·价格/套餐,CH-Google Gemini,gemini advanced subscription,1900.0,0.0,google ai plus subscription,90500.0,38.9,优惠词,,198920.0,第二波（随频道页上线，作页内模块）,"主打词 google ai plus subscription（90,500 / KD 38.9）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回"
+50,第5批,A 低 KD（≤30）,COL-Gemini API / AI Studio（价格/套餐/免费档/免费额度/免费API/免费试用/品牌/导航/学生/教育）,栏目,Gemini API / AI Studio（价格/套餐/免费档/免费额度/免费API/免费试用/品牌/导航/学生/教育）,CH-Google Gemini,gemini api costs,1300.0,3.3,google ai studio free plan,8100.0,45.2,优惠词,,762880.0,第二波（随频道页上线，作页内模块）,"主打词 google ai studio free plan（8,100 / KD 45.2）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回"
+51,第6批,A 低 KD（≤30）,COL-Veo（价格/套餐/优惠码/折扣/免费档/免费额度/免费API/品牌/导航/新用户/首月）,栏目,Veo（价格/套餐/优惠码/折扣/免费档/免费额度/免费API/品牌/导航/新用户/首月）,CH-Google Gemini,veo price,720.0,0.0,veo price,720.0,0.0,优惠词,,354160.0,第二波（随频道页上线，作页内模块）,
+52,第6批,B 中 KD（30–50）,COL-GitHub Copilot·学生/教育,栏目,GitHub Copilot·学生/教育,CH-GitHub Copilot,github copilot for students,590.0,38.8,github copilot for students,590.0,38.8,优惠词,,16060.0,第二波（第一波100%收录后，约5–10周）,
+53,第6批,B 中 KD（30–50）,HUB-学生,频道（优惠类型）,AI Student Discounts（学生优惠）,首页,ai student discounts,320.0,32.4,ai student discounts,320.0,32.4,类别词,,380.0,第2个月,
+54,第6批,B 中 KD（30–50）,COL-Microsoft 365 Copilot·免费档/免费额度/免费API,栏目,Microsoft 365 Copilot·免费档/免费额度/免费API,CH-Microsoft Copilot,microsoft 365 copilot free version,18100.0,34.6,microsoft 365 copilot free version,18100.0,34.6,优惠词,,19820.0,第二波（随频道页上线，作页内模块）,
+55,第6批,B 中 KD（30–50）,COL-Kling·免费档/免费额度/免费API,栏目,Kling·免费档/免费额度/免费API,CH-Kling,kling ai free,2900.0,37.6,kling ai free,2900.0,37.6,优惠词,,5250.0,第二波（随频道页上线，作页内模块）,
+56,第6批,B 中 KD（30–50）,COL-Cursor·免费档/免费额度/免费API,栏目,Cursor·免费档/免费额度/免费API,CH-Cursor,is cursor free,2900.0,45.9,is cursor free,2900.0,45.9,优惠词,,8410.0,第二波（随频道页上线，作页内模块）,
+57,第6批,B 中 KD（30–50）,COL-Gemini / Google AI 订阅·学生/教育,栏目,Gemini / Google AI 订阅·学生/教育,CH-Google Gemini,google ai pro for student,2400.0,45.4,google ai pro for student,2400.0,45.4,优惠词,,58880.0,第二波（随频道页上线，作页内模块）,
+58,第6批,B 中 KD（30–50）,COL-Gemini / Google AI 订阅·免费试用,栏目,Gemini / Google AI 订阅·免费试用,CH-Google Gemini,google ai pro free trial,1600.0,36.7,google ai pro free trial,1600.0,36.7,优惠词,,2390.0,第二波（随频道页上线，作页内模块）,
+59,第6批,B 中 KD（30–50）,COL-Google Antigravity（价格/套餐/免费档/免费额度/免费API/品牌/导航/学生/教育/新用户/首月）,栏目,Google Antigravity（价格/套餐/免费档/免费额度/免费API/品牌/导航/学生/教育/新用户/首月）,CH-Google Gemini,google antigravity pricing,1300.0,35.9,google antigravity pricing,1300.0,35.9,优惠词,,278520.0,第二波（随频道页上线，作页内模块）,
+60,第6批,B 中 KD（30–50）,COL-Midjourney·价格/套餐,栏目,Midjourney·价格/套餐,CH-Midjourney,midjourney basic plan,1300.0,44.6,midjourney basic plan,1300.0,44.6,优惠词,how much is midjourney（480 / KD 26.1）,3940.0,第二波（随频道页上线，作页内模块）,
+61,第7批,B 中 KD（30–50）,HUB-API平台,频道（优惠类型）,AI API Platform Deals（合规 API 平台优惠）,首页,cheapest llm api,260.0,35.8,cheapest llm api,260.0,35.8,类别词,,3030.0,第二波后（AWS Bedrock 页上线后，OpenRouter 页随第3波）,
+62,第7批,A 低 KD（≤30）,PP-AWS Bedrock,内页（产品主页）,AWS Bedrock,HUB-API平台,aws bedrock price,2400.0,26.1,aws bedrock price,2400.0,26.1,优惠词,,43820.0,第二波（第一波100%收录后，约5–10周）,
+63,第7批,A 低 KD（≤30）,PP-OpenRouter,内页（产品主页）,OpenRouter,HUB-API平台,openrouter price,1600.0,21.9,openrouter free models,2900.0,36.7,优惠词,,224880.0,第3波+（每批约10页，过门禁再上）,"主打词 openrouter free models（2,900 / KD 36.7）在 30–50 档；页内有 KD≤30、月搜≥500 的优惠词，先作过渡主打词，之后换回"
+64,第7批,A 低 KD（≤30）,PP-Azure OpenAI,内页（产品主页）,Azure OpenAI,HUB-API平台,azure openai service pricing,590.0,18.3,azure openai service pricing,590.0,18.3,优惠词,,15470.0,第3波+（每批约10页，过门禁再上）,
+65,第7批,B 中 KD（30–50）,CH-HeyGen,频道（产品家族）,HeyGen,首页,heygen price,2400.0,38.0,heygen price,2400.0,38.0,优惠词,,336600.0,第3波·第一批（v3 新增频道，主打词KD≤50）,
+66,第7批,B 中 KD（30–50）,CH-DeepSeek,频道（产品家族）,DeepSeek,首页,deepseek price,2400.0,40.2,deepseek price,2400.0,40.2,优惠词,,1496830.0,第3波·第一批（v3 新增频道，主打词KD≤50）,
+67,第7批,B 中 KD（30–50）,COL-DeepSeek·价格/套餐,栏目,DeepSeek·价格/套餐,CH-DeepSeek,deepseek api price,3600.0,31.5,deepseek api price,3600.0,31.5,优惠词,,10900.0,第3波·第一批（随新增频道上线，作页内模块）,
+68,第7批,B 中 KD（30–50）,CH-Higgsfield,频道（产品家族）,Higgsfield,首页,higgsfield ai price,2400.0,40.8,higgsfield ai price,2400.0,40.8,优惠词,,208560.0,第3波·第一批（v3 新增频道，主打词KD≤50）,
+69,第7批,B 中 KD（30–50）,CH-ElevenLabs,频道（产品家族）,ElevenLabs,首页,elevenlabs price,1900.0,36.3,elevenlabs price,1900.0,36.3,优惠词,,642770.0,第3波·第一批（v3 新增频道，主打词KD≤50）,
+70,第7批,B 中 KD（30–50）,CH-Notion AI,频道（产品家族）,Notion AI,首页,notion ai price,1300.0,33.8,notion ai price,1300.0,33.8,优惠词,,39960.0,第3波·第一批（v3 新增频道，主打词KD≤50）,
+71,第8批,B 中 KD（30–50）,PP-WorkBuddy,内页（产品主页）,WorkBuddy,HUB-产品地图,workbuddy,49500.0,43.6,workbuddy,49500.0,43.6,品牌词,,52050.0,第3波+（每批约10页，过门禁再上）,
+72,第8批,B 中 KD（30–50）,PP-Udio,内页（产品主页）,Udio,HUB-产品地图,udio,27100.0,38.3,udio,27100.0,38.3,品牌词,,42970.0,第3波+（每批约10页，过门禁再上）,
+73,第8批,B 中 KD（30–50）,PP-Pixelcut,内页（产品主页）,Pixelcut,HUB-产品地图,pixelcut,18100.0,32.4,pixelcut,18100.0,32.4,品牌词,,42290.0,第3波+（每批约10页，过门禁再上）,
+74,第8批,B 中 KD（30–50）,PP-Vidu,内页（产品主页）,Vidu,HUB-产品地图,vidu ai,18100.0,48.6,vidu ai,18100.0,48.6,品牌词,,47150.0,第3波+（每批约10页，过门禁再上）,
+75,第8批,B 中 KD（30–50）,PP-Dify,内页（产品主页）,Dify,HUB-产品地图,dify,14800.0,38.0,dify,14800.0,38.0,品牌词,,20380.0,第3波+（每批约10页，过门禁再上）,
+76,第8批,B 中 KD（30–50）,COL-Grok·免费档/免费额度/免费API,栏目,Grok·免费档/免费额度/免费API,CH-Grok,is grok free,8100.0,41.0,is grok free,8100.0,41.0,优惠词,,28660.0,第3波+（每批约10页，过门禁再上）,
+77,第8批,B 中 KD（30–50）,COL-Grok·免费试用,栏目,Grok·免费试用,CH-Grok,grok free trial,4400.0,49.2,grok free trial,4400.0,49.2,优惠词,,4960.0,第3波+（每批约10页，过门禁再上）,
+78,第8批,B 中 KD（30–50）,PP-Kimi Code,内页（产品主页）,Kimi Code,HUB-产品地图,kimi code plans,3600.0,42.6,kimi code plans,3600.0,42.6,优惠词,,16210.0,第3波+（每批约10页，过门禁再上）,
+79,第8批,B 中 KD（30–50）,PP-Devin,内页（产品主页）,Devin,HUB-产品地图,devin pricing,720.0,49.0,devin pricing,720.0,49.0,优惠词,,17000.0,第3波+（每批约10页，过门禁再上）,
+80,第8批,B 中 KD（30–50）,PP-Groq,内页（产品主页）,Groq,HUB-API平台,groq free tier,320.0,40.4,groq free tier,320.0,40.4,优惠词,,85980.0,第3波+（每批约10页，过门禁再上）,
+81,第9批,B 中 KD（30–50）,PP-Amazon Q Developer,内页（产品主页）,Amazon Q Developer,HUB-产品地图,amazon q developer pricing,170.0,35.9,amazon q developer pricing,170.0,35.9,优惠词,,5840.0,第3波+（每批约10页，过门禁再上）,
+82,第9批,C 高 KD（>50）,COL-Microsoft Copilot 个人版·免费档/免费额度/免费API,栏目,Microsoft Copilot 个人版·免费档/免费额度/免费API,CH-Microsoft Copilot,microsoft copilot free version,9900.0,89.3,microsoft copilot free version,9900.0,89.3,优惠词,,25050.0,第二波（随频道页上线，作页内模块）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+83,第9批,C 高 KD（>50）,PP-D-ID,内页（产品主页）,D-ID,HUB-产品地图,d-id,201000.0,66.4,d-id,201000.0,66.4,品牌词,,219710.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+84,第9批,C 高 KD（>50）,PP-Pika,内页（产品主页）,Pika,HUB-产品地图,pika,110000.0,51.8,pika,110000.0,51.8,品牌词,,160800.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+85,第9批,C 高 KD（>50）,PP-Runway,内页（产品主页）,Runway,HUB-产品地图,runway ai,40500.0,84.6,runway ai,40500.0,84.6,品牌词,,92510.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+86,第9批,C 高 KD（>50）,PP-Replicate,内页（产品主页）,Replicate,HUB-API平台,replicate,33100.0,71.4,replicate,33100.0,71.4,品牌词,,39030.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+87,第9批,C 高 KD（>50）,PP-Trae,内页（产品主页）,Trae,HUB-产品地图,trae,27100.0,62.1,trae,27100.0,62.1,品牌词,,30210.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+88,第9批,C 高 KD（>50）,PP-Fireflies,内页（产品主页）,Fireflies,HUB-产品地图,fireflies ai,27100.0,67.1,fireflies ai,27100.0,67.1,品牌词,,36600.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+89,第9批,C 高 KD（>50）,PP-Cline,内页（产品主页）,Cline,HUB-产品地图,cline,22200.0,53.5,cline,22200.0,53.5,品牌词,,27860.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+90,第9批,C 高 KD（>50）,PP-Mistral,内页（产品主页）,Mistral,HUB-产品地图,mistral ai,22200.0,65.0,mistral ai,22200.0,65.0,品牌词,,29100.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+91,第10批,C 高 KD（>50）,PP-Jasper,内页（产品主页）,Jasper,HUB-产品地图,jasper ai,14800.0,55.4,jasper ai,14800.0,55.4,品牌词,,17100.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+92,第10批,C 高 KD（>50）,PP-Coze,内页（产品主页）,Coze,HUB-产品地图,coze,12100.0,57.3,coze,12100.0,57.3,品牌词,,14340.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+93,第10批,C 高 KD（>50）,PP-Character.AI,内页（产品主页）,Character.AI,HUB-产品地图,character ai free,12100.0,83.0,character ai free,12100.0,83.0,优惠词,,7032260.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+94,第10批,C 高 KD（>50）,PP-Fotor,内页（产品主页）,Fotor,HUB-产品地图,fotor background remover,720.0,58.2,fotor background remover,720.0,58.2,品牌词,,97280.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+95,第10批,C 高 KD（>50）,PP-Leonardo,内页（产品主页）,Leonardo,HUB-产品地图,leonardo.ai pricing,320.0,50.8,leonardo.ai pricing,320.0,50.8,优惠词,,105770.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+96,第10批,C 高 KD（>50）,PP-Cerebras,内页（产品主页）,Cerebras,HUB-API平台,cerebras pricing,260.0,51.3,cerebras pricing,260.0,51.3,优惠词,,84370.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
+97,第10批,C 高 KD（>50）,PP-Hugging Face,内页（产品主页）,Hugging Face,HUB-API平台,hugging face pricing,170.0,60.4,hugging face pricing,170.0,60.4,优惠词,,447100.0,第3波+（每批约10页，过门禁再上）,页内没有 KD≤50 且过门槛的优惠词可作过渡，放高 KD 批
