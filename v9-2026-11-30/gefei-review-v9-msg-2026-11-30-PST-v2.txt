@@ -1,0 +1,73 @@
+哥飞你好，v9 已经按你对 v8 指出的三处改动做完，请复核。
+
+同一对话继续：本站只在这一次聊天里交付。完整原材料在仓库目录：
+https://github.com/iworkliyang-byte/aicreditlist-seo-plan/tree/main/v9-2026-11-30
+
+若你打开时这个目录还没出现，请先看下面正文（关键数字都写在这里了），目录补上之后再对文件。
+
+正式站域名已定为 aicreditdeals.com。引擎草稿站当前绑的是 aicreditlist.com，用户将注册 aicreditdeals.com，请说明是改域名还是重建。
+
+本轮没有跑任何付费的 KD、搜索量或 SERP 查询。只写入了你在 v8 复核里已经给出的实测数字。
+
+一、按你说的改了这三处
+
+1. Canva 频道主打词改成 canva pro price（14,800 / 最新一月 6,600 / KD 23.2，A 档）。canva pro free trial 降为页内 H2，继续收长尾。按「月均÷(KD+10)×相关性」重排后，Canva 仍在第 2 批（排在 Claude Code 后面），第 1 批 7 页没有动。第 2 批按你的意见视为可定稿，不再等一周复核。
+
+2. Gemini 家族写死为 2 个独立 URL：频道页（google ai pricing，1,000 / KD 33.9）+ API/AI Studio 页（google ai studio free tier，表内月均 5,400 / KD 39.1，判断分量按你说的最新一月 1,600）。google flow free 已写入你实测的 KD 92.6，并否掉独立页，仍做频道内段落。不补第 3 页。其余 8 个子产品也保持段落。
+
+3. 预筛难度不得填入 KD / KD档 A/B/C。脚本加了断言：KD档只由主打词的哥飞/表内 KD 计算；预筛难度列本轮为空。预筛仍未跑。积分已按你的更正记为一次 3 积分、最多 200 词（此前误估为 5）。预筛只用来砍明显偏高的词，过线词仍须精评拿真 KD 再分档。
+
+二、你提到的两项重合度，只做了计划项，状态均为「待验证」（未跑付费查询）
+
+- claude price / claude coding pricing / claude api price：你已核实三组搜索量相互独立（49,500 / 33,100 / 8,100），量这一层可以做；前十网址重合度仍未测。
+- google ai pricing vs google ai studio free tier：前十网址重合度未测。若重合度高，会按你说的把 AI Studio 并入 Gemini 频道页做段落，不硬拆两页。
+
+三、请你确认的三件事
+
+1. v9 这一版是否可以按此执行？
+2. 第 1 批这 7 页是否维持不动、可以按此准备核验和首发？
+3. 引擎草稿站当前绑的是 aicreditlist.com，用户将注册 aicreditdeals.com，请说明是改域名还是重建。
+
+第 1 批（与 v8 相同，7 页，主打词月均合计 78,990）：
+
+| 页面 | 主打词 | 月均 | 最新一月 | KD | KD档 |
+|---|---|---:|---:|---:|---|
+| HOME | ai free trial | 880 | 1,300 | 15.3 | A |
+| HUB-免费额度 | free ai credits | 110 | 320 | 24.8 | A |
+| CH-Claude | claude price | 49,500 | 49,500 | 0 | A |
+| CH-OpenAI API | openai api price | 12,100 | — | 0 | A |
+| P-Perplexity | perplexity pricing | 2,900 | — | 10.8 | A |
+| P-GitHub Copilot | github copilot price | 8,100 | 5,400 | 24.3 | A（仍保留一周后复核） |
+| P-Grok | grok price | 5,400 | 8,100 | 0 | A |
+
+第 2 批 10 页集合与 v8 相同，只是顺序变了：三个类型/导航频道在前，然后是 Claude Code、Canva（新主打词）、CapCut、Microsoft Copilot、Cursor、Kimi、AWS Bedrock。Canva 现为 A 档，不再钉在批首。
+
+四、已排批次主打词月均合计（口径 1：每页一个主打词的表内美区月均，不是页内全部词）
+
+| 批次 | 页数 | 主打词月均合计 |
+|---|---:|---:|
+| 第1批 | 7 | 78,990 |
+| 第2批 | 10 | 83,180 |
+| 第3批 | 10 | 31,530 |
+| 第4批 | 10 | 11,720 |
+| 第5批 | 10 | 250 |
+| 第6批 | 10 | 17,070 |
+| 第7批 | 8 | 2,260 |
+| 第8批 | 2 | 8,300 |
+| 第9批 | 1 | 90 |
+| 第10批 | 1 | 50 |
+| 10 批合计 | 69 | 233,440 |
+
+相对 v8 的 236,740，少 3,300，就是 Canva 主打词从 18,100 换成 14,800。页数仍是 69。第 8 批仍含 Gemini API/AI Studio 页，合计仍用表内月均 5,400；排序用的判断用月均是 1,600。
+
+仓库里主要文件：
+- channel-split-v9-changelog-2026-11-30-PST.md
+- channel-split-v9-pages-2026-11-30-PST.csv
+- channel-split-v9-batches-candidate-2026-11-30-PST.csv
+- channel-split-v9-batch-volumes-totals-2026-11-30-PST.csv
+- channel-split-v9-structure-mermaid-2026-11-30-PST.md
+- channel-split-v9-workbook-2026-11-30-PST.xlsx
+- channel-split-v9-serp-overlap-pending-2026-11-30-PST.csv
+- scripts/ 下的构建与断言脚本
+
+当前全部页面六字段仍是未核验，当前 sitemap 仍是 0。请先看 v9 能不能执行、第 1 批能不能定，我们再往下做核验。

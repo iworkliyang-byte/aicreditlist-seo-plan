@@ -1,0 +1,12 @@
+﻿批次,页数,有主打词月均的页数,主打词月均合计,已有最新一月的页数,已有最新一月合计（不全，勿当整批最新合计）,缺最新一月的页
+第1批,7,7,78990.0,5,64620.0,CH-OpenAI API、P-Perplexity
+第2批,10,9,83180.0,2,28800.0,HUB-学生、HUB-API平台、HUB-产品地图、P-CapCut、CH-Microsoft Copilot、P-Cursor、P-Kimi、P-AWS Bedrock
+第3批,10,10,31530.0,2,38500.0,P-Copilot Studio、P-Midjourney、P-Replit、P-MiniMax、P-Kiro、P-Qwen、P-Azure OpenAI、P-Windsurf
+第4批,10,10,11720.0,0,,P-Codex、P-Microsoft Copilot 个人版、P-OpenCode、P-Higgsfield、P-Lovable、P-v0、P-Hailuo、P-JetBrains AI、P-Krea、P-Pika
+第5批,10,10,250.0,0,,P-Groq、P-Tabnine、P-Leonardo、P-Devin、P-Vidu、P-Trae、P-Mistral、P-Cody、P-Luma、P-文心 ERNIE
+第6批,10,10,17070.0,0,,P-Cerebras、P-JetBrains Junie、P-Coze、P-DeepSeek、P-Kimi Code、P-Kling、P-HeyGen、P-ElevenLabs、P-Notion AI、P-GLM / Z.ai
+第7批,8,8,2260.0,1,1600.0,P-Vertex AI、P-Sora、P-Amazon Q Developer、P-Ideogram、P-豆包 Doubao、P-Recraft、P-Roo Code
+第8批,2,2,8300.0,1,1600.0,P-OpenRouter
+第9批,1,1,90.0,0,,P-Cohere
+第10批,1,1,50.0,0,,P-Anyscale
+10 批合计,69,68,233440.0,11,,58 页缺最新一月，故不汇总最新一月合计
