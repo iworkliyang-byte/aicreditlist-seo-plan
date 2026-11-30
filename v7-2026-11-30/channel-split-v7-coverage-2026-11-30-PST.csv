@@ -1,0 +1,284 @@
+﻿产品实体,产品家族,产品主页,上级,表里有词的优惠类型,类型频道入口,产品地图卡片,页面优惠模板,候选批次
+Canva,Canva,CH-Canva,首页,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第1批
+ChatGPT,ChatGPT,CH-ChatGPT,首页,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Claude 订阅,Claude,CH-Claude,首页,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第1批
+Gemini / Google AI 订阅,Google Gemini,CH-Google Gemini,首页,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+Microsoft 365 Copilot,Microsoft Copilot,CH-Microsoft Copilot,首页,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第2批
+OpenAI API,OpenAI API,CH-OpenAI API,首页,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第1批
+10Web,10Web,P-10Web,HUB-产品地图,免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+AI21,AI API 平台（合规聚合/云推理）,P-AI21,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+AIML API,AI API 平台（合规聚合/云推理）,P-AIML API,HUB-API平台,价格与套餐,HUB-API平台；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+AIVA,AIVA,P-AIVA,HUB-产品地图,免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+AWS Bedrock,AI API 平台（合规聚合/云推理）,P-AWS Bedrock,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第2批
+Abacus ChatLLM,Abacus ChatLLM,P-Abacus ChatLLM,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Adobe Firefly,Adobe Firefly,P-Adobe Firefly,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Aider,Aider,P-Aider,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Amazon Q Developer,Amazon Q Developer,P-Amazon Q Developer,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+Amp,Amp,P-Amp,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Anyscale,AI API 平台（合规聚合/云推理）,P-Anyscale,HUB-API平台,价格与套餐,HUB-API平台；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第9批
+Anything (Create),Anything (Create),P-Anything (Create),HUB-产品地图,免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Augment Code,Augment Code,P-Augment Code,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Azure AI Foundry,AI API 平台（合规聚合/云推理）,P-Azure AI Foundry,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠,HUB-API平台；HUB-免费额度；HUB-学生；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Azure OpenAI,AI API 平台（合规聚合/云推理）,P-Azure OpenAI,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠,HUB-API平台；HUB-免费额度；HUB-学生；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+Base44,Base44,P-Base44,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Baseten,AI API 平台（合规聚合/云推理）,P-Baseten,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Beacons,Beacons,P-Beacons,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Beautiful.ai,Beautiful.ai,P-Beautiful.ai,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Blackbox AI,Blackbox AI,P-Blackbox AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Bolt.new,Bolt.new,P-Bolt.new,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+BytePlus ModelArk,AI API 平台（合规聚合/云推理）,P-BytePlus ModelArk,HUB-API平台,价格与套餐,HUB-API平台；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+CapCut,CapCut,P-CapCut,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第2批
+Captions,Captions,P-Captions,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Cartesia,Cartesia,P-Cartesia,HUB-产品地图,价格与套餐；学生 / 教育优惠,HUB-学生；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Cerebras,AI API 平台（合规聚合/云推理）,P-Cerebras,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-API平台；HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+Chai,Chai,P-Chai,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Character.AI,Character.AI,P-Character.AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+ChatPDF,ChatPDF,P-ChatPDF,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Chutes,AI API 平台（合规聚合/云推理）,P-Chutes,HUB-API平台,免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-API平台；HUB-免费额度；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Cici AI,Cici AI,P-Cici AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Civitai,Civitai,P-Civitai,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Claude API,Claude,P-Claude API,CH-Claude,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+Claude Code,Claude,P-Claude Code,CH-Claude,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第2批
+ClickUp Brain,ClickUp Brain,P-ClickUp Brain,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Cline,Cline,P-Cline,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Clipdrop,Clipdrop,P-Clipdrop,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Cloudflare Workers AI,AI API 平台（合规聚合/云推理）,P-Cloudflare Workers AI,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+CodeBuddy,CodeBuddy,P-CodeBuddy,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+CodeRabbit,CodeRabbit,P-CodeRabbit,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Codeium,Codeium,P-Codeium,HUB-产品地图,免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Codex,ChatGPT,P-Codex,CH-ChatGPT,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+Cody,Cody,P-Cody,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+Cohere,AI API 平台（合规聚合/云推理）,P-Cohere,HUB-API平台,价格与套餐,HUB-API平台；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第8批
+Colossyan,Colossyan,P-Colossyan,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Consensus,Consensus,P-Consensus,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Continue,Continue,P-Continue,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Copilot Studio,Microsoft Copilot,P-Copilot Studio,CH-Microsoft Copilot,价格与套餐；免费试用,产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+Copy.ai,Copy.ai,P-Copy.ai,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Coze,Coze,P-Coze,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Creatify,Creatify,P-Creatify,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Cursor,Cursor,P-Cursor,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第2批
+D-ID,D-ID,P-D-ID,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+DeepInfra,AI API 平台（合规聚合/云推理）,P-DeepInfra,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+DeepSeek,DeepSeek,P-DeepSeek,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Descript,Descript,P-Descript,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Devin,Devin,P-Devin,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+Dia Browser,Dia Browser,P-Dia Browser,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Dify,Dify,P-Dify,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Dreamina,Dreamina,P-Dreamina,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Durable,Durable,P-Durable,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+EaseMate,EaseMate,P-EaseMate,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Eden AI,AI API 平台（合规聚合/云推理）,P-Eden AI,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-API平台；HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Elementor AI,Elementor AI,P-Elementor AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+ElevenLabs,ElevenLabs,P-ElevenLabs,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Elicit,Elicit,P-Elicit,HUB-产品地图,免费档 / 免费额度 / 免费 API；学生 / 教育优惠,HUB-免费额度；HUB-学生,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Emergent,Emergent,P-Emergent,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Evoto,Evoto,P-Evoto,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+FLUX,FLUX,P-FLUX,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Factory Droid,Factory Droid,P-Factory Droid,HUB-产品地图,免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Fathom,Fathom,P-Fathom,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Featherless,AI API 平台（合规聚合/云推理）,P-Featherless,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-API平台；HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Fellou,Fellou,P-Fellou,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Felo,Felo,P-Felo,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Figma AI,Figma AI,P-Figma AI,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Firebase Studio,Google Gemini,P-Firebase Studio,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Fireflies,Fireflies,P-Fireflies,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Fireworks AI,AI API 平台（合规聚合/云推理）,P-Fireworks AI,HUB-API平台,（无）,HUB-API平台,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Fish Audio,Fish Audio,P-Fish Audio,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Flair AI,Flair AI,P-Flair AI,HUB-产品地图,免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Fliki,Fliki,P-Fliki,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Flowith,Flowith,P-Flowith,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Fotor,Fotor,P-Fotor,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Freepik,Freepik,P-Freepik,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Fyxer,Fyxer,P-Fyxer,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+GLM / Z.ai,GLM / Z.ai,P-GLM / Z.ai,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Gamma,Gamma,P-Gamma,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Gauth,Gauth,P-Gauth,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Gemini API / AI Studio,Google Gemini,P-Gemini API / AI Studio,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠,HUB-API平台；HUB-免费额度；HUB-学生；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第9批
+Gemini CLI,Google Gemini,P-Gemini CLI,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第11批
+Gemini Code Assist,Google Gemini,P-Gemini Code Assist,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第12批
+Genmo,Genmo,P-Genmo,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Genspark,Genspark,P-Genspark,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+GitHub Copilot,GitHub Copilot,P-GitHub Copilot,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第1批
+GitLab Duo,GitLab Duo,P-GitLab Duo,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Glean,Glean,P-Glean,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Google Antigravity,Google Gemini,P-Google Antigravity,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第10批
+Google Flow,Google Gemini,P-Google Flow,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Google Jules,Google Gemini,P-Google Jules,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Google Whisk,Google Gemini,P-Google Whisk,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Grammarly,Grammarly,P-Grammarly,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Granola,Granola,P-Granola,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Greptile,Greptile,P-Greptile,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Grok,Grok,P-Grok,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第2批
+Groq,AI API 平台（合规聚合/云推理）,P-Groq,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-API平台；HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+Gumloop,Gumloop,P-Gumloop,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Hailuo,Hailuo,P-Hailuo,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+Harvey,Harvey,P-Harvey,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Hedra,Hedra,P-Hedra,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+HeyGen,HeyGen,P-HeyGen,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Higgsfield,Higgsfield,P-Higgsfield,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+Hostinger AI,Hostinger AI,P-Hostinger AI,HUB-产品地图,价格与套餐；免费试用,产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Hugging Face,AI API 平台（合规聚合/云推理）,P-Hugging Face,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Hume AI,Hume AI,P-Hume AI,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+HyperWrite,HyperWrite,P-HyperWrite,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Hyperbolic,AI API 平台（合规聚合/云推理）,P-Hyperbolic,HUB-API平台,（无）,HUB-API平台,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Ideogram,Ideogram,P-Ideogram,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+InVideo,InVideo,P-InVideo,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Jasper,Jasper,P-Jasper,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+JetBrains AI,JetBrains AI,P-JetBrains AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+JetBrains Junie,JetBrains Junie,P-JetBrains Junie,HUB-产品地图,价格与套餐；学生 / 教育优惠,HUB-学生；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+Jina AI,AI API 平台（合规聚合/云推理）,P-Jina AI,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+JustDone,JustDone,P-JustDone,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Kapwing,Kapwing,P-Kapwing,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Kilo Code,Kilo Code,P-Kilo Code,HUB-产品地图,免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Kimi,Kimi,P-Kimi,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第2批
+Kimi Code,Kimi Code,P-Kimi Code,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Kiro,Kiro,P-Kiro,HUB-产品地图,价格与套餐；新用户 / 首月价,HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+Kling,Kling,P-Kling,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Krea,Krea,P-Krea,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+Krisp,Krisp,P-Krisp,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+LTX Studio,LTX Studio,P-LTX Studio,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Lambda,AI API 平台（合规聚合/云推理）,P-Lambda,HUB-API平台,（无）,HUB-API平台,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Leonardo,Leonardo,P-Leonardo,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+Let's Enhance,Let's Enhance,P-Let's Enhance,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Lindy,Lindy,P-Lindy,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Liner AI,Liner AI,P-Liner AI,HUB-产品地图,学生 / 教育优惠,HUB-学生,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+LiteLLM,AI API 平台（合规聚合/云推理）,P-LiteLLM,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Llama,Llama,P-Llama,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Lovable,Lovable,P-Lovable,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+Lovart,Lovart,P-Lovart,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Luma,Luma,P-Luma,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+MagicSchool,MagicSchool,P-MagicSchool,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Magnific,Magnific,P-Magnific,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Manus,Manus,P-Manus,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+MaxAI,MaxAI,P-MaxAI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Mem,Mem,P-Mem,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Merlin,Merlin,P-Merlin,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Meshy,Meshy,P-Meshy,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Meta AI,Meta AI,P-Meta AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Microsoft Copilot 个人版,Microsoft Copilot,P-Microsoft Copilot 个人版,CH-Microsoft Copilot,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+Microsoft Designer,Microsoft Designer,P-Microsoft Designer,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Midjourney,Midjourney,P-Midjourney,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+MiniMax,MiniMax,P-MiniMax,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+Mistral,Mistral,P-Mistral,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+Mistral API,AI API 平台（合规聚合/云推理）,P-Mistral API,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Modal,AI API 平台（合规聚合/云推理）,P-Modal,HUB-API平台,（无）,HUB-API平台,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Monica,Monica,P-Monica,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Motion,Motion,P-Motion,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Mubert,Mubert,P-Mubert,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Mureka,Mureka,P-Mureka,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Murf,Murf,P-Murf,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Napkin AI,Napkin AI,P-Napkin AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Nebius AI Studio,AI API 平台（合规聚合/云推理）,P-Nebius AI Studio,HUB-API平台,价格与套餐；优惠码 / 折扣,HUB-API平台；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+NightCafe,NightCafe,P-NightCafe,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+NoteGPT,NoteGPT,P-NoteGPT,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+NotebookLM,Google Gemini,P-NotebookLM,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第13批
+Notion AI,Notion AI,P-Notion AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Notta,Notta,P-Notta,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Novita AI,AI API 平台（合规聚合/云推理）,P-Novita AI,HUB-API平台,（无）,HUB-API平台,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+OpenArt,OpenArt,P-OpenArt,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+OpenCode,OpenCode,P-OpenCode,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+OpenRouter,AI API 平台（合规聚合/云推理）,P-OpenRouter,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-API平台；HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+OpusClip,OpusClip,P-OpusClip,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Originality.ai,Originality.ai,P-Originality.ai,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Otter,Otter,P-Otter,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Perchance,Perchance,P-Perchance,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Perplexity,Perplexity,P-Perplexity,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第1批
+Phind,Phind,P-Phind,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Photoroom,Photoroom,P-Photoroom,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Pi,Pi,P-Pi,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Picsart,Picsart,P-Picsart,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Pictory,Pictory,P-Pictory,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Pieces,Pieces,P-Pieces,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Pika,Pika,P-Pika,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+PixAI,PixAI,P-PixAI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+PixVerse,PixVerse,P-PixVerse,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Pixelcut,Pixelcut,P-Pixelcut,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Plaud,Plaud,P-Plaud,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+PlayHT,PlayHT,P-PlayHT,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Playground,Playground,P-Playground,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Poe,Poe,P-Poe,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Pollo AI,Pollo AI,P-Pollo AI,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+PolyBuzz,PolyBuzz,P-PolyBuzz,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Portkey,AI API 平台（合规聚合/云推理）,P-Portkey,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Qoder,Qoder,P-Qoder,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Qodo,Qodo,P-Qodo,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Question AI,Question AI,P-Question AI,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+QuillBot,QuillBot,P-QuillBot,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Qwen,Qwen,P-Qwen,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+Read AI,Read AI,P-Read AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Recraft,Recraft,P-Recraft,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+Reface,Reface,P-Reface,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Relevance AI,Relevance AI,P-Relevance AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Replicate,AI API 平台（合规聚合/云推理）,P-Replicate,HUB-API平台,免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-API平台；HUB-免费额度；HUB-新用户（noindex）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Replika,Replika,P-Replika,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Replit,Replit,P-Replit,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+Requesty,AI API 平台（合规聚合/云推理）,P-Requesty,HUB-API平台,价格与套餐,HUB-API平台；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Resemble AI,Resemble AI,P-Resemble AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Retell AI,Retell AI,P-Retell AI,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Reve,Reve,P-Reve,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Riverside,Riverside,P-Riverside,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Roo Code,Roo Code,P-Roo Code,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+Rork,Rork,P-Rork,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+RunPod,AI API 平台（合规聚合/云推理）,P-RunPod,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-API平台；HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Runway,Runway,P-Runway,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Rytr,Rytr,P-Rytr,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+SambaNova,AI API 平台（合规聚合/云推理）,P-SambaNova,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+SciSpace,SciSpace,P-SciSpace,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+SeaArt,SeaArt,P-SeaArt,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+SenseTime,SenseTime,P-SenseTime,HUB-产品地图,价格与套餐,产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Sider,Sider,P-Sider,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+SiliconFlow,AI API 平台（合规聚合/云推理）,P-SiliconFlow,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Sintra,Sintra,P-Sintra,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Skywork,Skywork,P-Skywork,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Sora,Sora,P-Sora,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+Soundful,Soundful,P-Soundful,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Soundraw,Soundraw,P-Soundraw,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Speechify,Speechify,P-Speechify,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Stability AI,Stability AI,P-Stability AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Submagic,Submagic,P-Submagic,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Suno,Suno,P-Suno,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Superhuman,Superhuman,P-Superhuman,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Synthesia,Synthesia,P-Synthesia,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Tabnine,Tabnine,P-Tabnine,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+Talkie,Talkie,P-Talkie,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Taskade,Taskade,P-Taskade,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Tensor.Art,Tensor.Art,P-Tensor.Art,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Together AI,AI API 平台（合规聚合/云推理）,P-Together AI,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Topaz Labs,Topaz Labs,P-Topaz Labs,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Trae,Trae,P-Trae,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+Turnitin,Turnitin,P-Turnitin,HUB-产品地图,学生 / 教育优惠；优惠码 / 折扣,HUB-学生；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+TypingMind,TypingMind,P-TypingMind,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Udio,Udio,P-Udio,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+VEED,VEED,P-VEED,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Veo,Google Gemini,P-Veo,CH-Google Gemini,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第8批
+Vercel AI Gateway,AI API 平台（合规聚合/云推理）,P-Vercel AI Gateway,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Vertex AI,AI API 平台（合规聚合/云推理）,P-Vertex AI,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第6批
+Vidu,Vidu,P-Vidu,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+Viggle,Viggle,P-Viggle,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Vizard,Vizard,P-Vizard,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Voyage AI,AI API 平台（合规聚合/云推理）,P-Voyage AI,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用,HUB-API平台；HUB-免费额度；产品地图价格列；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Vozo,Vozo,P-Vozo,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Warp,Warp,P-Warp,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+WellSaid,WellSaid,P-WellSaid,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Windsurf,Windsurf,P-Windsurf,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第3批
+Wispr Flow,Wispr Flow,P-Wispr Flow,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Wix AI,Wix AI,P-Wix AI,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+Wolfram,Wolfram,P-Wolfram,HUB-产品地图,免费档 / 免费额度 / 免费 API；学生 / 教育优惠,HUB-免费额度；HUB-学生,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Wordtune,Wordtune,P-Wordtune,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+WorkBuddy,WorkBuddy,P-WorkBuddy,HUB-产品地图,价格与套餐；免费试用；优惠码 / 折扣,产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Writesonic,Writesonic,P-Writesonic,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-学生；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+You.com,You.com,P-You.com,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠；优惠码 / 折扣,HUB-免费额度；HUB-学生；产品地图价格列；首页 H2 优惠码模块；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Zed,Zed,P-Zed,HUB-产品地图,免费档 / 免费额度 / 免费 API；免费试用；学生 / 教育优惠,HUB-免费额度；HUB-学生；首页（Free Trials 清单）,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+Zencoder,Zencoder,P-Zencoder,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+fal.ai,AI API 平台（合规聚合/云推理）,P-fal.ai,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+getimg.ai,getimg.ai,P-getimg.ai,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+n8n,n8n,P-n8n,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+tl;dv,tl;dv,P-tl;dv,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；优惠码 / 折扣,HUB-免费额度；产品地图价格列；首页 H2 优惠码模块,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+v0,v0,P-v0,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；学生 / 教育优惠,HUB-免费额度；HUB-学生；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第4批
+文心 ERNIE,文心 ERNIE,P-文心 ERNIE,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API；新用户 / 首月价,HUB-免费额度；HUB-新用户（noindex）；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第5批
+文心快码 Comate,文心快码 Comate,P-文心快码 Comate,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+混元 Hunyuan,混元 Hunyuan,P-混元 Hunyuan,HUB-产品地图,免费档 / 免费额度 / 免费 API,HUB-免费额度,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+豆包 Doubao,豆包 Doubao,P-豆包 Doubao,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,第7批
+通义万相 Wan,通义万相 Wan,P-通义万相 Wan,HUB-产品地图,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
+通义灵码 Lingma,通义灵码 Lingma,P-通义灵码 Lingma,HUB-产品地图,（无）,产品地图卡片,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,信息完整页（暂不进打词序列）
+阿里云百炼 Model Studio,AI API 平台（合规聚合/云推理）,P-阿里云百炼 Model Studio,HUB-API平台,价格与套餐；免费档 / 免费额度 / 免费 API,HUB-API平台；HUB-免费额度；产品地图价格列,有,价格 / 免费档 / 试用 / 学生 / API 额度 / 优惠码 六格全列，官方没有的写「无」,待补KD后定批次
